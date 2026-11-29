@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795842816264,
+  "updatedAt": 1795925677429,
   "groups": [
     [
       "2026-11-25",
@@ -33,7 +33,7 @@
           "name": null,
           "title": "Remove CarrierWave",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8296",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 2
         },
         {
@@ -41,7 +41,7 @@
           "name": null,
           "title": "Remove CarrierWave",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8296",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 5
         },
         {
@@ -49,7 +49,7 @@
           "name": null,
           "title": "Closed issue #8196 - 🐞 Bug bundler-audit fails on master - new advisories for puma, sanitize, omniauth and msgpack",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8196",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 1
         },
         {
@@ -214,7 +214,7 @@
           "name": null,
           "title": "Closed issue #8142 - Lint - RuboCop ArgumentAlignment offenses in toggle_star_spec.rb on master",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8142",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 1
         },
         {
@@ -222,8 +222,16 @@
           "name": null,
           "title": "Closed issue #8116 - 🐞 BugCI lint fails on bundler-audit - new advisories for rack 3.2.6 and addressable 2.9.0",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8116",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - bump rails to 8.1.4.1, rack, addressable, loofah, nokogiri and rails-html-sanitizer (#8116)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8117",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 5
         },
         {
           "username": "yashveer-1",
@@ -240,14 +248,6 @@
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1547",
           "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
           "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "fix - bump rails to 8.1.4.1, rack, addressable, loofah, nokogiri and rails-html-sanitizer (#8116)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8117",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 5
         },
         {
           "username": "Princess0407",
@@ -371,7 +371,7 @@
           "name": null,
           "title": "Review on PR #8327",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8327",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 4
         },
         {
@@ -379,7 +379,7 @@
           "name": null,
           "title": "Closed issue #1586 - Security - malware was force-pushed into PRs from Eternity0207 (now suspended) and ran in your CI",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1586",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 1
         },
         {
@@ -552,8 +552,24 @@
           "name": null,
           "title": "Closed issue #8194 - 🐞 Bug - \"Static type checking\" (steep check) hangs ~6h, so every Ruby on Rails CI test job times out",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 5
         },
         {
           "username": "yashveer-1",
@@ -569,22 +585,6 @@
           "title": "fix(simulator) - cap fit-to-view zoom and remove red canvasArea background",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1558",
           "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 5
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
           "points": 5
         },
         {
@@ -709,7 +709,7 @@
           "name": null,
           "title": "Fix docker-publish - use metadata action tags (lowercase)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8219",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 2
         },
         {
@@ -717,7 +717,7 @@
           "name": null,
           "title": "Chore/simplify docker publish",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8218",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 2
         },
         {
@@ -725,7 +725,7 @@
           "name": null,
           "title": "Fix docker-publish - use metadata action tags (lowercase)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8219",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 5
         },
         {
@@ -733,7 +733,7 @@
           "name": null,
           "title": "Chore/simplify docker publish",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8218",
-          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?u=a7289671a2d228cf269bc52e064be89f13882e10&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
           "points": 5
         },
         {
@@ -1210,6 +1210,648 @@
       ]
     ],
     [
+      "2026-11-28",
+      [
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8328 - Errno - - ENOSPC - No space left on device @ rb_sys_fail_on_write - /tmp/ActiveStorage-2970304-20261126-362041-weeilk.jpeg (Errno - - ENOSPC)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8328",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8326 - ActiveRecord - - QueryCanceled - PG - - QueryCanceled - ERROR - canceling statement due to statement timeout (ActiveRecord - - QueryCanceled)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8326",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8333 - ActiveRecord - - RecordNotUnique - PG - - UniqueViolation - ERROR - duplicate key value violates unique constraint \"index_projects_on_slug_and_author\" (ActiveRecord - - RecordNotUnique)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8333",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8331 - ActiveJob - - DeserializationError - Error while trying to deserialize arguments - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - could not write init file - No space left on device (ActiveJob - - DeserializationError)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8331",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8329 - ActiveJob - - DeserializationError - Error while trying to deserialize arguments - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - could not write init file - No space left on device (ActiveJob - - DeserializationError)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8329",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8325 - ActiveRecord - - QueryCanceled - PG - - QueryCanceled - ERROR - canceling statement due to statement timeout (ActiveRecord - - QueryCanceled)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8325",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8330 - ActiveJob - - DeserializationError - Error while trying to deserialize arguments - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - could not write init file - No space left on device (ActiveJob - - DeserializationError)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8330",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8315 - ActionView - - Template - - Error - The asset \"svgs/user.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8315",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8318 - ActionView - - Template - - Error - The asset \"svgs/forkProject.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8318",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8322 - Regexp - - TimeoutError - regexp match timeout (Regexp - - TimeoutError)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8322",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8314 - ActionView - - Template - - Error - The asset \"examples/fullAdder_n.jpg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8314",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8316 - ActionView - - Template - - Error - The asset \"favicon.ico\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8316",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8321 - ActionView - - Template - - Error - The asset \"svgs/viewGroup.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8321",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8320 - ActionView - - Template - - Error - The asset \"svgs/email.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8320",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8319 - ActionView - - Template - - Error - The asset \"svgs/viewGroup.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8319",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8317 - ActionView - - Template - - Error - The asset \"empty_project/default.png\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8317",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8312 - Sprockets - - Rails - - Helper - - AssetNotFound - The asset \"empty_project/default.png\" is not present in the asset pipeline. (Sprockets - - Rails - - Helper - - AssetNotFound)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8312",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8310 - ActionView - - Template - - Error - The asset \"svgs/user.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8310",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8308 - ActionView - - Template - - Error - The asset \"svgs/signup.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8308",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8307 - ActionView - - Template - - Error - The asset \"svgs/noResult.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8307",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8304 - ActionView - - Template - - Error - The asset \"svgs/noProject.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8304",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8305 - ActionView - - Template - - Error - The asset \"svgs/login.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8305",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8311 - ActionView - - Template - - Error - The asset \"svgs/calendar.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8311",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8306 - ActionView - - Template - - Error - The asset \"svgs/user.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8306",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8309 - ActionView - - Template - - Error - The asset \"svgs/viewGroup.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8309",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8313 - ActionView - - Template - - Error - The asset \"svgs/createCopy.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8313",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8301 - ActiveRecord - - StatementInvalid - PG - - UndefinedTable - ERROR - relation \"comment_threads\" does not exist (ActiveRecord - - StatementInvalid)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8301",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8299 - ActionView - - Template - - Error - The asset 'application.css' was not found in the load path. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8299",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8300 - ActionView - - Template - - Error - The asset 'application.css' was not found in the load path. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8300",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8302 - ActionView - - Template - - Error - The asset \"empty_project/default.png\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8302",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8293 - ActiveRecord - - QueryCanceled - PG - - QueryCanceled - ERROR - canceling statement due to statement timeout (ActiveRecord - - QueryCanceled)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8293",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8298 - ActionView - - Template - - Error - PG - - UndefinedTable - ERROR - relation \"comment_threads\" does not exist (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8298",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8292 - ActiveRecord - - QueryCanceled - PG - - QueryCanceled - ERROR - canceling statement due to statement timeout (ActiveRecord - - QueryCanceled)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8292",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8294 - Errno - - EPIPE - Broken pipe @ rb_sys_fail_on_write - <STDERR> (Errno - - EPIPE)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8294",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8303 - ActionView - - Template - - Error - The asset \"svgs/arrowRight.svg\" is not present in the asset pipeline. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8303",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8297 - ActionView - - Template - - Error - The asset 'application.css' was not found in the load path. (ActionView - - Template - - Error)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8297",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8286 - ActiveRecord - - ConnectionNotEstablished - safely connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8286",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8287 - ActiveRecord - - ConnectionNotEstablished - safely connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8287",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8291 - ActiveRecord - - QueryCanceled - PG - - QueryCanceled - ERROR - canceling statement due to statement timeout (ActiveRecord - - QueryCanceled)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8291",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8290 - ActiveRecord - - StatementInvalid - safely PG - - DiskFull - ERROR - could not extend file \"base/16887/16912.13\" - No space left on device (ActiveRecord - - StatementInvalid)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8290",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8283 - ActiveRecord - - ConnectionNotEstablished - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8283",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8284 - ActiveRecord - - ConnectionNotEstablished - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is in recovery mode (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8284",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8285 - ActiveRecord - - ConnectionNotEstablished - safely connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8285",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8282 - ActiveRecord - - ConnectionNotEstablished - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8282",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8289 - ActiveRecord - - StatementInvalid - PG - - DiskFull - ERROR - could not write init file - No space left on device (ActiveRecord - - StatementInvalid)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8289",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8288 - ActiveRecord - - StatementInvalid - PG - - DiskFull - ERROR - could not write to file \"base/pgsql_tmp/pgsql_tmp4102257.6\" - No space left on device (ActiveRecord - - StatementInvalid)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8288",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8279 - ActiveRecord - - ConnectionNotEstablished - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8279",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8281 - ActiveRecord - - ConnectionNotEstablished - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8281",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8278 - ActiveRecord - - ConnectionNotEstablished - connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is not yet accepting connections (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8278",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "tachyons",
+          "name": null,
+          "title": "Closed issue #8280 - ActiveRecord - - ConnectionNotEstablished - safely connection to server on socket \"/var/run/postgresql/.s.PGSQL.5433\" failed - FATAL - the database system is in recovery mode (ActiveRecord - - ConnectionNotEstablished)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8280",
+          "avatar_url": "https://avatars.githubusercontent.com/u/3112976?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "🐞 Bug Fresh production/self-hosted install seeds a default admin account with a known password",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8341",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #8341 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8341",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #8341 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8341",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "fix(simulator) - export high-impedance state for disabled ControlledInverter",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1608",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 2
+        },
+        {
+          "username": "abhisek",
+          "name": null,
+          "title": "ci - Upgrade vet to v2 to adopt Supply Chain Security Checks",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8327",
+          "avatar_url": "https://avatars.githubusercontent.com/u/31844?v=4",
+          "points": 5
+        },
+        {
+          "username": "rohit-h11",
+          "name": null,
+          "title": "fix - remove duplicate useState imports (#1423)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1610",
+          "avatar_url": "https://avatars.githubusercontent.com/u/255657273?v=4",
+          "points": 2
+        },
+        {
+          "username": "Diyan4444",
+          "name": null,
+          "title": "fix(vuesim) - guard v0 Tauri listeners with isTauri()",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1609",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263535358?v=4",
+          "points": 2
+        }
+      ]
+    ],
+    [
+      "2026-11-18",
+      [
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - bump puma, sanitize, omniauth and msgpack for bundler-audit advisories (#8196)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8197",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "🐞 Bug bundler-audit fails on master - new advisories for puma, sanitize, omniauth and msgpack",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8196",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #8196 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8196",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "yashveer-1",
+          "name": null,
+          "title": "🐞 Bug - Cannot type spaces when renaming an existing circuit/sheet in Properties panel",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1553",
+          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
+          "points": 1
+        },
+        {
+          "username": "yashveer-1",
+          "name": null,
+          "title": "🐞 Bug - Double-clicking subcircuit fails to update Project Properties panel and active tab highlight",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1552",
+          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
+          "points": 1
+        },
+        {
+          "username": "yashveer-1",
+          "name": null,
+          "title": "Labeled issue #1552 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1552",
+          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
+          "points": 2
+        },
+        {
+          "username": "yashveer-1",
+          "name": null,
+          "title": "Labeled issue #1553 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1553",
+          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
+          "points": 2
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "🐞 Bug - Recover Project fails for unsaved project work in v0 dev and build version",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1554",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 1
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "Labeled issue #1554 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1554",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 2
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "docs - fix stale hotkey binder and Verilog docs, broken README link",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1551",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 2
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "🐞 Bug - Stale hotkey binder docs, Circuit2Verilog formatting, and broken README link",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1550",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 1
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "Labeled issue #1550 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1550",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 2
+        },
+        {
+          "username": "KrishangeeTayal",
+          "name": null,
+          "title": "fix - preserve spaces when renaming circuit sheets",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1555",
+          "avatar_url": "https://avatars.githubusercontent.com/u/244515928?v=4",
+          "points": 2
+        },
+        {
+          "username": "SkIzazAhmed",
+          "name": null,
+          "title": "🐞 Bug - \"Static type checking\" (steep check) hangs ~6h, so every Ruby on Rails CI test job times out",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
+          "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
+          "points": 1
+        },
+        {
+          "username": "SkIzazAhmed",
+          "name": null,
+          "title": "Labeled issue #8194 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
+          "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
+          "points": 2
+        },
+        {
+          "username": "SkIzazAhmed",
+          "name": null,
+          "title": "Labeled issue #8194 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
+          "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
+          "points": 2
+        },
+        {
+          "username": "karthik120710",
+          "name": null,
+          "title": "fix - move Facebook OAuth access token from URL to Authorization header",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8193",
+          "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
+          "points": 2
+        },
+        {
+          "username": "karthik120710",
+          "name": null,
+          "title": "🐞 Bug`Security Facebook OAuth access token passed as URL query parameter`",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8192",
+          "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
+          "points": 1
+        },
+        {
+          "username": "karthik120710",
+          "name": null,
+          "title": "Labeled issue #8192 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8192",
+          "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
+          "points": 2
+        },
+        {
+          "username": "pranshup04",
+          "name": null,
+          "title": "🐞 Bug Removing all organization external links does not clear them on save",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263219144?v=4",
+          "points": 1
+        },
+        {
+          "username": "pranshup04",
+          "name": null,
+          "title": "Labeled issue #8195 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263219144?v=4",
+          "points": 2
+        },
+        {
+          "username": "pranshup04",
+          "name": null,
+          "title": "Labeled issue #8195 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
+          "avatar_url": "https://avatars.githubusercontent.com/u/263219144?v=4",
+          "points": 2
+        }
+      ]
+    ],
+    [
       "2026-11-27",
       [
         {
@@ -1375,272 +2017,6 @@
           "title": "fix - default production log level to info via RAILS_LOG_LEVEL (#7898)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8224",
           "avatar_url": "https://avatars.githubusercontent.com/u/168967379?v=4",
-          "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-11-18",
-      [
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "🐞 Bug - Cannot type spaces when renaming an existing circuit/sheet in Properties panel",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1553",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 1
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "🐞 Bug - Double-clicking subcircuit fails to update Project Properties panel and active tab highlight",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1552",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 1
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "Labeled issue #1552 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1552",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "Labeled issue #1553 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1553",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "fix - bump puma, sanitize, omniauth and msgpack for bundler-audit advisories (#8196)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8197",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "🐞 Bug bundler-audit fails on master - new advisories for puma, sanitize, omniauth and msgpack",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8196",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 1
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Labeled issue #8196 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8196",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "Goblin-24",
-          "name": null,
-          "title": "🐞 Bug - Recover Project fails for unsaved project work in v0 dev and build version",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1554",
-          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-          "points": 1
-        },
-        {
-          "username": "Goblin-24",
-          "name": null,
-          "title": "Labeled issue #1554 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1554",
-          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-          "points": 2
-        },
-        {
-          "username": "parth-9292",
-          "name": null,
-          "title": "docs - fix stale hotkey binder and Verilog docs, broken README link",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1551",
-          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
-          "points": 2
-        },
-        {
-          "username": "parth-9292",
-          "name": null,
-          "title": "🐞 Bug - Stale hotkey binder docs, Circuit2Verilog formatting, and broken README link",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1550",
-          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
-          "points": 1
-        },
-        {
-          "username": "parth-9292",
-          "name": null,
-          "title": "Labeled issue #1550 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1550",
-          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
-          "points": 2
-        },
-        {
-          "username": "KrishangeeTayal",
-          "name": null,
-          "title": "fix - preserve spaces when renaming circuit sheets",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1555",
-          "avatar_url": "https://avatars.githubusercontent.com/u/244515928?v=4",
-          "points": 2
-        },
-        {
-          "username": "SkIzazAhmed",
-          "name": null,
-          "title": "🐞 Bug - \"Static type checking\" (steep check) hangs ~6h, so every Ruby on Rails CI test job times out",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
-          "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
-          "points": 1
-        },
-        {
-          "username": "SkIzazAhmed",
-          "name": null,
-          "title": "Labeled issue #8194 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
-          "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
-          "points": 2
-        },
-        {
-          "username": "SkIzazAhmed",
-          "name": null,
-          "title": "Labeled issue #8194 - pending triage",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
-          "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
-          "points": 2
-        },
-        {
-          "username": "karthik120710",
-          "name": null,
-          "title": "fix - move Facebook OAuth access token from URL to Authorization header",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8193",
-          "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
-          "points": 2
-        },
-        {
-          "username": "karthik120710",
-          "name": null,
-          "title": "🐞 Bug`Security Facebook OAuth access token passed as URL query parameter`",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8192",
-          "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
-          "points": 1
-        },
-        {
-          "username": "karthik120710",
-          "name": null,
-          "title": "Labeled issue #8192 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8192",
-          "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
-          "points": 2
-        },
-        {
-          "username": "pranshup04",
-          "name": null,
-          "title": "🐞 Bug Removing all organization external links does not clear them on save",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
-          "avatar_url": "https://avatars.githubusercontent.com/u/263219144?v=4",
-          "points": 1
-        },
-        {
-          "username": "pranshup04",
-          "name": null,
-          "title": "Labeled issue #8195 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
-          "avatar_url": "https://avatars.githubusercontent.com/u/263219144?v=4",
-          "points": 2
-        },
-        {
-          "username": "pranshup04",
-          "name": null,
-          "title": "Labeled issue #8195 - pending triage",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
-          "avatar_url": "https://avatars.githubusercontent.com/u/263219144?v=4",
-          "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-11-15",
-      [
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "🐞 Bug Setup docs list outdated Ruby versions across all guides",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8180",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 1
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Labeled issue #8180 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8180",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "UwaisBaig",
-          "name": null,
-          "title": "style(users) - preserve aspect ratio with object-fit cover on profile pictures (#8164)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8185",
-          "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
-          "points": 2
-        },
-        {
-          "username": "UwaisBaig",
-          "name": null,
-          "title": "i18n(hi) - add missing Hindi translations for homepage and navbar (#8181)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8184",
-          "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
-          "points": 2
-        },
-        {
-          "username": "UwaisBaig",
-          "name": null,
-          "title": "fix(simulator) - respond with 406 on unsupported formats instead of missing template 500 (#8118)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8183",
-          "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
-          "points": 2
-        },
-        {
-          "username": "UwaisBaig",
-          "name": null,
-          "title": "fix(users) - avoid calling signed_id on unpersisted profile picture blobs (#8174)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8182",
-          "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
-          "points": 2
-        },
-        {
-          "username": "Princess0407",
-          "name": null,
-          "title": "Security - Upgrade Rails 8.1.3.1 → 8.1.4.1 (High severity advisories)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8186",
-          "avatar_url": "https://avatars.githubusercontent.com/u/109491718?v=4",
-          "points": 1
-        },
-        {
-          "username": "KrishangeeTayal",
-          "name": null,
-          "title": "Potential v1 auto-layout issue - downstream devices collapse into the same layer after a feedback loop",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1541",
-          "avatar_url": "https://avatars.githubusercontent.com/u/244515928?v=4",
-          "points": 1
-        },
-        {
-          "username": "swastik-basu",
-          "name": null,
-          "title": "🐞 Bug - Homepage contains untranslated English text when Hindi locale is selected",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8181",
-          "avatar_url": "https://avatars.githubusercontent.com/u/147093746?v=4",
-          "points": 1
-        },
-        {
-          "username": "swastik-basu",
-          "name": null,
-          "title": "Labeled issue #8181 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8181",
-          "avatar_url": "https://avatars.githubusercontent.com/u/147093746?v=4",
           "points": 2
         }
       ]

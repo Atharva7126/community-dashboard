@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1795925677406,
-  "lastFetchedAt": 1795925677406,
-  "startDate": "2025-11-29",
-  "endDate": "2026-11-29",
+  "updatedAt": 1796014095924,
+  "lastFetchedAt": 1796014095924,
+  "startDate": "2025-11-30",
+  "endDate": "2026-11-30",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -32532,8 +32532,12 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 202,
+      "total_points": 204,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 37,
+          "points": 74
+        },
         "Issue opened": {
           "count": 17,
           "points": 17
@@ -32542,16 +32546,17 @@
           "count": 24,
           "points": 48
         },
-        "PR opened": {
-          "count": 36,
-          "points": 72
-        },
         "PR merged": {
           "count": 13,
           "points": 65
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "points": 2
+        },
         {
           "date": "2026-11-28",
           "count": 3,
@@ -32759,6 +32764,13 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-29T12:39:30Z",
+          "title": "Skip development seeds in production (#8341)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
+          "points": 2
+        },
         {
           "type": "Issue opened",
           "occured_at": "2026-11-28T12:34:18Z",
@@ -67978,6 +67990,35 @@
           "occured_at": "2025-01-21T19:20:34Z",
           "title": "Review on PR #386",
           "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/386",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "username": "Audiki",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202402238?v=4",
+      "role": "Contributor",
+      "total_points": 4,
+      "activity_breakdown": {
+        "Review submitted": {
+          "count": 1,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "points": 4
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-29T19:40:39Z",
+          "title": "Review on PR #8350",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
           "points": 4
         }
       ]

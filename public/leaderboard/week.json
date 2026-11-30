@@ -1,8 +1,8 @@
 {
   "period": "week",
-  "updatedAt": 1795925677420,
-  "startDate": "2026-11-22",
-  "endDate": "2026-11-29",
+  "updatedAt": 1796014095938,
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-30",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -594,8 +594,12 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 22,
+      "total_points": 24,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 3,
+          "points": 6
+        },
         "Issue opened": {
           "count": 2,
           "points": 2
@@ -604,16 +608,17 @@
           "count": 3,
           "points": 6
         },
-        "PR opened": {
-          "count": 2,
-          "points": 4
-        },
         "PR merged": {
           "count": 2,
           "points": 10
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "points": 2
+        },
         {
           "date": "2026-11-28",
           "count": 3,
@@ -636,6 +641,13 @@
         }
       ],
       "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-29T12:39:30Z",
+          "title": "Skip development seeds in production (#8341)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
+          "points": 2
+        },
         {
           "type": "Issue opened",
           "occured_at": "2026-11-28T12:34:18Z",
@@ -1080,11 +1092,11 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
       "role": "Contributor",
-      "total_points": 13,
+      "total_points": 12,
       "activity_breakdown": {
         "Issue opened": {
-          "count": 3,
-          "points": 3
+          "count": 2,
+          "points": 2
         },
         "Issue labeled": {
           "count": 4,
@@ -1105,11 +1117,6 @@
           "date": "2026-11-24",
           "count": 4,
           "points": 7
-        },
-        {
-          "date": "2026-11-22",
-          "count": 1,
-          "points": 1
         }
       ],
       "activities": [
@@ -1161,13 +1168,6 @@
           "title": "Labeled issue #1580 - pending triage",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1580",
           "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T13:14:38Z",
-          "title": "Performance - Browser UI freezes on cyclic circuits during simulation loop",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1575",
-          "points": 1
         }
       ]
     },
@@ -1306,67 +1306,6 @@
       ]
     },
     {
-      "username": "Saniya-r-Shaikh",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-      "role": "Contributor",
-      "total_points": 8,
-      "activity_breakdown": {
-        "Issue opened": {
-          "count": 2,
-          "points": 2
-        },
-        "Issue labeled": {
-          "count": 3,
-          "points": 6
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-22",
-          "count": 5,
-          "points": 8
-        }
-      ],
-      "activities": [
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T14:29:42Z",
-          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T08:11:16Z",
-          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T14:29:44Z",
-          "title": "Labeled issue #1576 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:17Z",
-          "title": "Labeled issue #1574 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:18Z",
-          "title": "Labeled issue #1574 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "cynicalmindset",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/166590584?v=4",
@@ -1414,118 +1353,6 @@
       ]
     },
     {
-      "username": "parth-9292",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
-      "role": "Contributor",
-      "total_points": 5,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        },
-        "Issue opened": {
-          "count": 1,
-          "points": 1
-        },
-        "Issue labeled": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-28",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 2,
-          "points": 3
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-28T05:55:10Z",
-          "title": "fix(simulator) - export high-impedance state for disabled ControlledInverter",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1608",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T16:34:59Z",
-          "title": "🐞 Bug - ControlledInverter does not preserve tri-state behavior in Verilog export",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1577",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T16:35:01Z",
-          "title": "Labeled issue #1577 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1577",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Kushalv06",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/216526196?v=4",
-      "role": "Contributor",
-      "total_points": 5,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        },
-        "Issue opened": {
-          "count": 1,
-          "points": 1
-        },
-        "Issue labeled": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-25",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 2,
-          "points": 3
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-25T10:02:19Z",
-          "title": "fix - prevent crash when viewing group with member/mentor avatars (#8220)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8295",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T16:35:06Z",
-          "title": "🐞 Bug - Viewing group crashes when a member/mentor has profile picture in local development",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T16:35:07Z",
-          "title": "Labeled issue #8220 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "naman79820",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
@@ -1555,79 +1382,31 @@
       ]
     },
     {
-      "username": "Raunakxdev",
+      "username": "Audiki",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/293795032?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/202402238?v=4",
       "role": "Contributor",
       "total_points": 4,
       "activity_breakdown": {
-        "PR opened": {
-          "count": 2,
+        "Review submitted": {
+          "count": 1,
           "points": 4
         }
       },
       "daily_activity": [
         {
-          "date": "2026-11-23",
+          "date": "2026-11-29",
           "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-23T06:20:06Z",
-          "title": "docs - clarify mux and demux descriptions",
-          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/548",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-22T17:18:15Z",
-          "title": "docs - improve Chapter 1 introduction readability",
-          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/547",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "givemehat",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/126698576?v=4",
-      "role": "Contributor",
-      "total_points": 4,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 2,
-          "points": 4
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-22",
-          "count": 2,
           "points": 4
         }
       ],
       "activities": [
         {
-          "type": "PR opened",
-          "occured_at": "2026-11-22T06:24:39Z",
-          "title": "fix(testbench) - clear previous test resultValues when test or circuit changes (#1571)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1573",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-22T06:16:01Z",
-          "title": "fix(testbench) - reset test dialog title and type when circuit has no test (#1570)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1572",
-          "points": 2
+          "type": "Review submitted",
+          "occured_at": "2026-11-29T19:40:39Z",
+          "title": "Review on PR #8350",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
+          "points": 4
         }
       ]
     },
@@ -1736,6 +1515,93 @@
           "occured_at": "2026-11-27T05:40:45Z",
           "title": "fix(api) - default missing pagination params in project search",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8332",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "parth-9292",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-28",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-28T05:55:10Z",
+          "title": "fix(simulator) - export high-impedance state for disabled ControlledInverter",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1608",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Kushalv06",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/216526196?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-25",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-25T10:02:19Z",
+          "title": "fix - prevent crash when viewing group with member/mentor avatars (#8220)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8295",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Raunakxdev",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/293795032?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-23",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-23T06:20:06Z",
+          "title": "docs - clarify mux and demux descriptions",
+          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/548",
           "points": 2
         }
       ]

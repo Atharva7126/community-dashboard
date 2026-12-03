@@ -1,8 +1,8 @@
 {
   "period": "month",
-  "updatedAt": 1796237367932,
-  "startDate": "2026-11-02",
-  "endDate": "2026-12-02",
+  "updatedAt": 1796337171447,
+  "startDate": "2026-11-03",
+  "endDate": "2026-12-03",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -1160,26 +1160,31 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/142201449?v=4",
       "role": "Contributor",
-      "total_points": 96,
+      "total_points": 101,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 10,
+          "points": 20
+        },
+        "Issue opened": {
+          "count": 11,
+          "points": 11
+        },
+        "Issue labeled": {
+          "count": 15,
+          "points": 30
+        },
         "PR merged": {
           "count": 8,
           "points": 40
-        },
-        "PR opened": {
-          "count": 9,
-          "points": 18
-        },
-        "Issue opened": {
-          "count": 10,
-          "points": 10
-        },
-        "Issue labeled": {
-          "count": 14,
-          "points": 28
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-02",
+          "count": 3,
+          "points": 5
+        },
         {
           "date": "2026-11-26",
           "count": 1,
@@ -1242,6 +1247,27 @@
         }
       ],
       "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-02T20:23:40Z",
+          "title": "fix - preserve unsigned ALU logical outputs (#1620)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1621",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-02T20:01:02Z",
+          "title": "🐞 Bug - 32-bit ALU AND/OR produces negative values and breaks Output rendering",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1620",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-02T20:01:04Z",
+          "title": "Labeled issue #1620 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1620",
+          "points": 2
+        },
         {
           "type": "PR merged",
           "occured_at": "2026-11-26T12:46:53Z",
@@ -1536,15 +1562,15 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
       "role": "Contributor",
-      "total_points": 92,
+      "total_points": 88,
       "activity_breakdown": {
         "PR merged": {
           "count": 1,
           "points": 5
         },
         "Review submitted": {
-          "count": 17,
-          "points": 68
+          "count": 16,
+          "points": 64
         },
         "Issue closed": {
           "count": 17,
@@ -1603,11 +1629,6 @@
         },
         {
           "date": "2026-11-12",
-          "count": 1,
-          "points": 4
-        },
-        {
-          "date": "2026-11-03",
           "count": 1,
           "points": 4
         }
@@ -1857,13 +1878,6 @@
           "title": "Review on PR #1513",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1513",
           "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-03T06:24:20Z",
-          "title": "Review on PR #1491",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1491",
-          "points": 4
         }
       ]
     },
@@ -1872,19 +1886,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 56,
+      "total_points": 63,
       "activity_breakdown": {
         "PR opened": {
-          "count": 8,
-          "points": 16
+          "count": 9,
+          "points": 18
         },
         "Issue opened": {
-          "count": 10,
-          "points": 10
+          "count": 11,
+          "points": 11
         },
         "Issue labeled": {
-          "count": 10,
-          "points": 20
+          "count": 12,
+          "points": 24
         },
         "PR merged": {
           "count": 2,
@@ -1892,6 +1906,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-03",
+          "count": 4,
+          "points": 7
+        },
         {
           "date": "2026-12-02",
           "count": 3,
@@ -1951,9 +1970,44 @@
       "activities": [
         {
           "type": "PR opened",
+          "occured_at": "2026-12-03T10:44:13Z",
+          "title": "fix - remove redundant Rack - - Attack middleware registrations",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8429",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
           "occured_at": "2026-12-02T14:02:48Z",
           "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-03T10:37:26Z",
+          "title": "🐞 Bug - Rack - - Attack middleware is registered 3 times in config/application.rb",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-02T13:51:57Z",
+          "title": "perf(v1) - avoid rebinding PropertiesPanel jQuery listeners on every animation frame",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T10:37:27Z",
+          "title": "Labeled issue #8428 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T10:37:28Z",
+          "title": "Labeled issue #8428 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
           "points": 2
         },
         {
@@ -1962,13 +2016,6 @@
           "title": "fix(themer) - clear stale CSS variables on theme switch",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
           "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-02T13:51:57Z",
-          "title": "perf(v1) - avoid rebinding PropertiesPanel jQuery listeners on every animation frame",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
-          "points": 1
         },
         {
           "type": "Issue opened",
@@ -2166,19 +2213,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 54,
+      "total_points": 59,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 7,
+          "points": 7
+        },
+        "Issue labeled": {
+          "count": 10,
+          "points": 20
+        },
         "PR merged": {
           "count": 4,
           "points": 20
-        },
-        "Issue opened": {
-          "count": 6,
-          "points": 6
-        },
-        "Issue labeled": {
-          "count": 8,
-          "points": 16
         },
         "PR opened": {
           "count": 6,
@@ -2186,6 +2233,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-03",
+          "count": 3,
+          "points": 5
+        },
         {
           "date": "2026-11-30",
           "count": 3,
@@ -2243,6 +2295,27 @@
         }
       ],
       "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-03T18:56:50Z",
+          "title": "🐞 Bug - BitWidth +/- in v1 crashes with \"Maximum call stack size exceeded\"",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T18:56:51Z",
+          "title": "Labeled issue #1622 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T18:56:52Z",
+          "title": "Labeled issue #1622 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
+          "points": 2
+        },
         {
           "type": "PR merged",
           "occured_at": "2026-11-30T07:00:16Z",
@@ -3271,142 +3344,6 @@
       ]
     },
     {
-      "username": "Saniya-r-Shaikh",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-      "role": "Contributor",
-      "total_points": 22,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 3,
-          "points": 6
-        },
-        "Issue opened": {
-          "count": 4,
-          "points": 4
-        },
-        "Issue labeled": {
-          "count": 6,
-          "points": 12
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-01",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 5,
-          "points": 8
-        },
-        {
-          "date": "2026-11-04",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-11-02",
-          "count": 4,
-          "points": 7
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-01T14:02:49Z",
-          "title": "fix(testbench) - sync outputs for groups with zero outputs",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T14:29:42Z",
-          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T08:11:16Z",
-          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T14:29:44Z",
-          "title": "Labeled issue #1576 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:17Z",
-          "title": "Labeled issue #1574 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:18Z",
-          "title": "Labeled issue #1574 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-04T11:50:51Z",
-          "title": "fix(ui) - default empty project name to \"Untitled\" on blur",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1506",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-04T09:10:29Z",
-          "title": "🐞 Bug - Clearing the project name leaves it empty instead of defaulting to \"Untitled\"",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-04T09:10:31Z",
-          "title": "Labeled issue #1505 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-02T22:11:51Z",
-          "title": "fix(ui) - allow clearing circuit name field and apply \"Untitled\" fallback on blur",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1500",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-02T21:18:08Z",
-          "title": "🐞 Bug - Circuit name resets to \"Untitled\" on every keystroke, so the field cannot be cleared",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-02T21:18:09Z",
-          "title": "Labeled issue #1499 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-02T21:18:10Z",
-          "title": "Labeled issue #1499 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "parth-9292",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
@@ -3709,6 +3646,109 @@
           "title": "Review on PR #8165",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8165",
           "points": 4
+        }
+      ]
+    },
+    {
+      "username": "Saniya-r-Shaikh",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
+      "role": "Contributor",
+      "total_points": 15,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 4
+        },
+        "Issue opened": {
+          "count": 3,
+          "points": 3
+        },
+        "Issue labeled": {
+          "count": 4,
+          "points": 8
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5,
+          "points": 8
+        },
+        {
+          "date": "2026-11-04",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-01T14:02:49Z",
+          "title": "fix(testbench) - sync outputs for groups with zero outputs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T14:29:42Z",
+          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T08:11:16Z",
+          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T14:29:44Z",
+          "title": "Labeled issue #1576 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T08:11:17Z",
+          "title": "Labeled issue #1574 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T08:11:18Z",
+          "title": "Labeled issue #1574 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-04T11:50:51Z",
+          "title": "fix(ui) - default empty project name to \"Untitled\" on blur",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1506",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-04T09:10:29Z",
+          "title": "🐞 Bug - Clearing the project name leaves it empty instead of defaulting to \"Untitled\"",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-04T09:10:31Z",
+          "title": "Labeled issue #1505 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
+          "points": 2
         }
       ]
     },
@@ -4300,6 +4340,49 @@
           "occured_at": "2026-11-15T10:15:33Z",
           "title": "Labeled issue #8181 - 🐞 bug",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8181",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "anxkhn",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
+      "role": "Contributor",
+      "total_points": 6,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 3,
+          "points": 6
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-03",
+          "count": 3,
+          "points": 6
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-03T17:37:33Z",
+          "title": "security(auth) - expose public JWKS endpoint at /api/v1/jwks.json for key rotation",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8437",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-03T17:36:22Z",
+          "title": "security(auth) - support RFC 7638 kid JWKS key rotation and algorithm-agnostic JWT keys",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8436",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-03T17:35:19Z",
+          "title": "security(ssl) - enforce force_ssl with safe initial HSTS and /up exclusion",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8435",
           "points": 2
         }
       ]

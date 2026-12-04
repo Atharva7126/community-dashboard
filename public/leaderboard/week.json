@@ -1,8 +1,8 @@
 {
   "period": "week",
-  "updatedAt": 1796337171443,
-  "startDate": "2026-11-26",
-  "endDate": "2026-12-03",
+  "updatedAt": 1796385056728,
+  "startDate": "2026-11-27",
+  "endDate": "2026-12-04",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -1097,18 +1097,18 @@
           "points": 2
         },
         {
-          "type": "PR opened",
-          "occured_at": "2026-12-02T14:02:48Z",
-          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
-          "points": 2
-        },
-        {
           "type": "Issue opened",
           "occured_at": "2026-12-03T10:37:26Z",
           "title": "🐞 Bug - Rack - - Attack middleware is registered 3 times in config/application.rb",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
           "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-02T14:02:48Z",
+          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
+          "points": 2
         },
         {
           "type": "Issue opened",
@@ -1323,6 +1323,79 @@
       ]
     },
     {
+      "username": "Goblin-24",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+      "role": "Contributor",
+      "total_points": 10,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 2,
+          "points": 2
+        },
+        "Issue labeled": {
+          "count": 4,
+          "points": 8
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-03",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-11-27",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-03T22:37:11Z",
+          "title": "🐞 Bug - Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T22:37:13Z",
+          "title": "Labeled issue #1623 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T22:37:14Z",
+          "title": "Labeled issue #1623 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-27T18:34:07Z",
+          "title": "🐞 Bug - Chevron functions even no circuit present in next row",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-27T18:34:09Z",
+          "title": "Labeled issue #1606 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-27T18:34:10Z",
+          "title": "Labeled issue #1606 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "abhisek",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/31844?v=4",
@@ -1513,53 +1586,6 @@
       ]
     },
     {
-      "username": "Goblin-24",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-      "role": "Contributor",
-      "total_points": 5,
-      "activity_breakdown": {
-        "Issue opened": {
-          "count": 1,
-          "points": 1
-        },
-        "Issue labeled": {
-          "count": 2,
-          "points": 4
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-27",
-          "count": 3,
-          "points": 5
-        }
-      ],
-      "activities": [
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-27T18:34:07Z",
-          "title": "🐞 Bug - Chevron functions even no circuit present in next row",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-27T18:34:09Z",
-          "title": "Labeled issue #1606 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-27T18:34:10Z",
-          "title": "Labeled issue #1606 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "Psykii22",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/189542486?v=4",
@@ -1717,35 +1743,6 @@
           "title": "🐞 Bug - switchCircuit() and changeCircuitName() throw TypeError on an unknown circuit id",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1617",
           "points": 1
-        }
-      ]
-    },
-    {
-      "username": "pantha704",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/100998543?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-27",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-27T05:40:45Z",
-          "title": "fix(api) - default missing pagination params in project search",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8332",
-          "points": 2
         }
       ]
     },

@@ -1,8 +1,8 @@
 {
   "period": "month",
-  "updatedAt": 1796385056730,
-  "startDate": "2026-11-04",
-  "endDate": "2026-12-04",
+  "updatedAt": 1796446537205,
+  "startDate": "2026-11-05",
+  "endDate": "2026-12-05",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -2491,11 +2491,11 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/224918778?v=4",
       "role": "Contributor",
-      "total_points": 54,
+      "total_points": 52,
       "activity_breakdown": {
         "PR opened": {
-          "count": 12,
-          "points": 24
+          "count": 11,
+          "points": 22
         },
         "PR merged": {
           "count": 1,
@@ -2560,11 +2560,6 @@
           "date": "2026-11-07",
           "count": 6,
           "points": 10
-        },
-        {
-          "date": "2026-11-04",
-          "count": 1,
-          "points": 2
         }
       ],
       "activities": [
@@ -2763,13 +2758,6 @@
           "title": "Labeled issue #8135 - 🐞 bug",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8135",
           "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-04T20:30:07Z",
-          "title": "fix(contests) - point close/edit buttons at per-contest modals (#8057)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8127",
-          "points": 2
         }
       ]
     },
@@ -2778,7 +2766,7 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
       "role": "Contributor",
-      "total_points": 47,
+      "total_points": 45,
       "activity_breakdown": {
         "Issue opened": {
           "count": 7,
@@ -2789,8 +2777,8 @@
           "points": 20
         },
         "PR opened": {
-          "count": 5,
-          "points": 10
+          "count": 4,
+          "points": 8
         },
         "PR merged": {
           "count": 2,
@@ -2845,11 +2833,6 @@
         },
         {
           "date": "2026-11-05",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-04",
           "count": 1,
           "points": 2
         }
@@ -3015,13 +2998,6 @@
           "title": "fix - theme selection, preview rollback, and custom apply (#1504)",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1513",
           "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-04T22:24:36Z",
-          "title": "fix - resolve themes dialog selection, rollback, and custom theme persistence (#1504)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1508",
-          "points": 2
         }
       ]
     },
@@ -3030,7 +3006,7 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/229604335?v=4",
       "role": "Contributor",
-      "total_points": 35,
+      "total_points": 31,
       "activity_breakdown": {
         "PR opened": {
           "count": 3,
@@ -3049,8 +3025,8 @@
           "points": 15
         },
         "Review submitted": {
-          "count": 2,
-          "points": 8
+          "count": 1,
+          "points": 4
         }
       },
       "daily_activity": [
@@ -3076,11 +3052,6 @@
         },
         {
           "date": "2026-11-14",
-          "count": 1,
-          "points": 4
-        },
-        {
-          "date": "2026-11-04",
           "count": 1,
           "points": 4
         }
@@ -3161,13 +3132,6 @@
           "occured_at": "2026-11-14T14:00:56Z",
           "title": "Review on PR #1532",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1532",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-04T14:35:34Z",
-          "title": "Review on PR #1489",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1489",
           "points": 4
         }
       ]
@@ -3655,117 +3619,6 @@
       ]
     },
     {
-      "username": "hanshu922",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/281227202?v=4",
-      "role": "Contributor",
-      "total_points": 15,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 6,
-          "points": 12
-        },
-        "Issue opened": {
-          "count": 1,
-          "points": 1
-        },
-        "Issue labeled": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-12",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-10",
-          "count": 2,
-          "points": 4
-        },
-        {
-          "date": "2026-11-09",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-07",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-06",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-04",
-          "count": 2,
-          "points": 3
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-12T08:12:15Z",
-          "title": "feat - make search sorting options keyboard accessible(#8167)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8168",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T17:23:11Z",
-          "title": "fix - prevent duplicate push subscriptions and prune expired endpoints (#8016)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8151",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T12:37:53Z",
-          "title": "fix(testbench) - add validateBinding to avoid TypeError on missing lab… (#8014)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8149",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-09T17:01:07Z",
-          "title": "Fix - LTI grade passback score for letter and custom grading scales (#8144)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8144",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-07T10:55:04Z",
-          "title": "docs - update Windows setup guide to Ruby 3.3.5",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8138",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-06T21:50:48Z",
-          "title": "Localize error pages and use root_path for homepage link (#8133)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8133",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-04T14:21:21Z",
-          "title": "🐞 Bug - Windows setup docs list Ruby 3.2.1 but the project requires Ruby >= 3.3",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8125",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-04T14:21:23Z",
-          "title": "Labeled issue #8125 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8125",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "UwaisBaig",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
@@ -3847,9 +3700,9 @@
       ]
     },
     {
-      "username": "motalib6",
+      "username": "hanshu922",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/212304150?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281227202?v=4",
       "role": "Contributor",
       "total_points": 12,
       "activity_breakdown": {
@@ -3860,17 +3713,27 @@
       },
       "daily_activity": [
         {
-          "date": "2026-11-08",
+          "date": "2026-11-12",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-11-10",
+          "count": 2,
+          "points": 4
+        },
+        {
+          "date": "2026-11-09",
           "count": 1,
           "points": 2
         },
         {
           "date": "2026-11-07",
-          "count": 4,
-          "points": 8
+          "count": 1,
+          "points": 2
         },
         {
-          "date": "2026-11-05",
+          "date": "2026-11-06",
           "count": 1,
           "points": 2
         }
@@ -3878,44 +3741,44 @@
       "activities": [
         {
           "type": "PR opened",
-          "occured_at": "2026-11-08T14:46:22Z",
-          "title": "feat - add central logging system with leveled logs (#630)",
-          "link": "https://github.com/CircuitVerse/mobile-app/pull/683",
+          "occured_at": "2026-11-12T08:12:15Z",
+          "title": "feat - make search sorting options keyboard accessible(#8167)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8168",
           "points": 2
         },
         {
           "type": "PR opened",
-          "occured_at": "2026-11-07T12:26:31Z",
-          "title": "feat(v1) - add Pinia store for multi-file Verilog state (#1213)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1523",
+          "occured_at": "2026-11-10T17:23:11Z",
+          "title": "fix - prevent duplicate push subscriptions and prune expired endpoints (#8016)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8151",
           "points": 2
         },
         {
           "type": "PR opened",
-          "occured_at": "2026-11-07T12:19:48Z",
-          "title": "fix(v1) - pin CircuitElement propagationDelay type via JSDoc (#1416)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1522",
+          "occured_at": "2026-11-10T12:37:53Z",
+          "title": "fix(testbench) - add validateBinding to avoid TypeError on missing lab… (#8014)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8149",
           "points": 2
         },
         {
           "type": "PR opened",
-          "occured_at": "2026-11-07T12:15:47Z",
-          "title": "fix(v1) - sanitize CSS selector characters in stripTags (#786)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1521",
+          "occured_at": "2026-11-09T17:01:07Z",
+          "title": "Fix - LTI grade passback score for letter and custom grading scales (#8144)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8144",
           "points": 2
         },
         {
           "type": "PR opened",
-          "occured_at": "2026-11-07T12:05:30Z",
-          "title": "fix(v0) - normalize theme colors to #rrggbb (#727)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1520",
+          "occured_at": "2026-11-07T10:55:04Z",
+          "title": "docs - update Windows setup guide to Ruby 3.3.5",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8138",
           "points": 2
         },
         {
           "type": "PR opened",
-          "occured_at": "2026-11-05T03:50:07Z",
-          "title": "fix(v1) - align left/right labels in layout mode with subcircuit labels (#830)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1509",
+          "occured_at": "2026-11-06T21:50:48Z",
+          "title": "Localize error pages and use root_path for homepage link (#8133)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8133",
           "points": 2
         }
       ]
@@ -3993,6 +3856,68 @@
           "occured_at": "2026-11-22T08:11:18Z",
           "title": "Labeled issue #1574 - pending triage",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "motalib6",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/212304150?v=4",
+      "role": "Contributor",
+      "total_points": 10,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 5,
+          "points": 10
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-08",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-11-07",
+          "count": 4,
+          "points": 8
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-08T14:46:22Z",
+          "title": "feat - add central logging system with leveled logs (#630)",
+          "link": "https://github.com/CircuitVerse/mobile-app/pull/683",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-07T12:26:31Z",
+          "title": "feat(v1) - add Pinia store for multi-file Verilog state (#1213)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1523",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-07T12:19:48Z",
+          "title": "fix(v1) - pin CircuitElement propagationDelay type via JSDoc (#1416)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1522",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-07T12:15:47Z",
+          "title": "fix(v1) - sanitize CSS selector characters in stripTags (#786)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1521",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-07T12:05:30Z",
+          "title": "fix(v0) - normalize theme colors to #rrggbb (#727)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1520",
           "points": 2
         }
       ]
@@ -4205,6 +4130,64 @@
           "occured_at": "2026-11-26T15:41:57Z",
           "title": "ci - Upgrade vet to v2 to adopt Supply Chain Security Checks",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8327",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "AryaMourya",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
+      "role": "Contributor",
+      "total_points": 7,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        },
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-04",
+          "count": 4,
+          "points": 7
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-04T15:57:59Z",
+          "title": "fix - correct Test Bench tutorial tooltip position",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1625",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-04T15:11:52Z",
+          "title": "🐞 Bug - Fix final Test Bench tooltip positioning in simulator tutorial",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-04T15:11:53Z",
+          "title": "Labeled issue #1624 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-04T15:11:54Z",
+          "title": "Labeled issue #1624 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
           "points": 2
         }
       ]
@@ -5019,6 +5002,35 @@
       ]
     },
     {
+      "username": "Abhishek-IITP",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/165031056?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-04",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-04T17:41:16Z",
+          "title": "fix(ui) - refine dashboard links and interaction cues",
+          "link": "https://github.com/CircuitVerse/community-dashboard/pull/283",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "lovevarshney2007",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/232798887?v=4",
@@ -5333,35 +5345,6 @@
           "occured_at": "2026-11-08T04:26:25Z",
           "title": "fix - ignore invalid clipboard data on paste (#1486)",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1525",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Nadiya-Shaikh",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/142484981?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-04",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-04T15:45:31Z",
-          "title": "Fix - Warn before deleting circuits used as SubCircuits",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1507",
           "points": 2
         }
       ]

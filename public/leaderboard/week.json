@@ -1,8 +1,8 @@
 {
   "period": "week",
-  "updatedAt": 1796385056728,
-  "startDate": "2026-11-27",
-  "endDate": "2026-12-04",
+  "updatedAt": 1796446537189,
+  "startDate": "2026-11-28",
+  "endDate": "2026-12-05",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -1047,163 +1047,6 @@
       ]
     },
     {
-      "username": "yashveer-1",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-      "role": "Contributor",
-      "total_points": 27,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 5,
-          "points": 10
-        },
-        "Issue opened": {
-          "count": 5,
-          "points": 5
-        },
-        "Issue labeled": {
-          "count": 6,
-          "points": 12
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-03",
-          "count": 4,
-          "points": 7
-        },
-        {
-          "date": "2026-12-02",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-12-01",
-          "count": 4,
-          "points": 6
-        },
-        {
-          "date": "2026-11-27",
-          "count": 5,
-          "points": 9
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-03T10:44:13Z",
-          "title": "fix - remove redundant Rack - - Attack middleware registrations",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8429",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-03T10:37:26Z",
-          "title": "🐞 Bug - Rack - - Attack middleware is registered 3 times in config/application.rb",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
-          "points": 1
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-02T14:02:48Z",
-          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-02T13:51:57Z",
-          "title": "perf(v1) - avoid rebinding PropertiesPanel jQuery listeners on every animation frame",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-03T10:37:27Z",
-          "title": "Labeled issue #8428 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-03T10:37:28Z",
-          "title": "Labeled issue #8428 - pending triage",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-01T07:23:27Z",
-          "title": "fix(themer) - clear stale CSS variables on theme switch",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-01T12:27:25Z",
-          "title": "docs - update Windows native installation guide for Ruby 4.0 and setup steps",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8403",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-01T06:50:17Z",
-          "title": "🐞 Bug - Switching themes leaves stale CSS custom properties on documentElement",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-02T13:51:59Z",
-          "title": "Labeled issue #1615 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-01T06:50:18Z",
-          "title": "Labeled issue #1611 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-27T17:54:32Z",
-          "title": "fix(circuit) - normalize circuit id comparison in switchCircuit",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1605",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-27T14:09:33Z",
-          "title": "fix(themer) - use --bg-tabs instead of --bg-tab in theme preview SVG",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1604",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-27T13:53:37Z",
-          "title": "🐞 Bug - getThemeCardSvg() references non-existent --bg-tab instead of --bg-tabs",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1603",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-27T13:53:38Z",
-          "title": "Labeled issue #1603 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1603",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-27T13:53:39Z",
-          "title": "Labeled issue #1603 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1603",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "aryan7071",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
@@ -1323,15 +1166,19 @@
       ]
     },
     {
-      "username": "Goblin-24",
+      "username": "yashveer-1",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 10,
+      "total_points": 18,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 3,
+          "points": 6
+        },
         "Issue opened": {
-          "count": 2,
-          "points": 2
+          "count": 4,
+          "points": 4
         },
         "Issue labeled": {
           "count": 4,
@@ -1341,101 +1188,154 @@
       "daily_activity": [
         {
           "date": "2026-12-03",
+          "count": 4,
+          "points": 7
+        },
+        {
+          "date": "2026-12-02",
           "count": 3,
           "points": 5
         },
         {
-          "date": "2026-11-27",
-          "count": 3,
-          "points": 5
+          "date": "2026-12-01",
+          "count": 4,
+          "points": 6
         }
       ],
       "activities": [
         {
-          "type": "Issue opened",
-          "occured_at": "2026-12-03T22:37:11Z",
-          "title": "🐞 Bug - Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-03T22:37:13Z",
-          "title": "Labeled issue #1623 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-03T22:37:14Z",
-          "title": "Labeled issue #1623 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
+          "type": "PR opened",
+          "occured_at": "2026-12-03T10:44:13Z",
+          "title": "fix - remove redundant Rack - - Attack middleware registrations",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8429",
           "points": 2
         },
         {
           "type": "Issue opened",
-          "occured_at": "2026-11-27T18:34:07Z",
-          "title": "🐞 Bug - Chevron functions even no circuit present in next row",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
+          "occured_at": "2026-12-03T10:37:26Z",
+          "title": "🐞 Bug - Rack - - Attack middleware is registered 3 times in config/application.rb",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
+          "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-02T14:02:48Z",
+          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-02T13:51:57Z",
+          "title": "perf(v1) - avoid rebinding PropertiesPanel jQuery listeners on every animation frame",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
           "points": 1
         },
         {
           "type": "Issue labeled",
-          "occured_at": "2026-11-27T18:34:09Z",
-          "title": "Labeled issue #1606 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
+          "occured_at": "2026-12-03T10:37:27Z",
+          "title": "Labeled issue #8428 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
           "points": 2
         },
         {
           "type": "Issue labeled",
-          "occured_at": "2026-11-27T18:34:10Z",
-          "title": "Labeled issue #1606 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
+          "occured_at": "2026-12-03T10:37:28Z",
+          "title": "Labeled issue #8428 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-01T07:23:27Z",
+          "title": "fix(themer) - clear stale CSS variables on theme switch",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-01T12:27:25Z",
+          "title": "docs - update Windows native installation guide for Ruby 4.0 and setup steps",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8403",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-01T06:50:17Z",
+          "title": "🐞 Bug - Switching themes leaves stale CSS custom properties on documentElement",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-02T13:51:59Z",
+          "title": "Labeled issue #1615 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-01T06:50:18Z",
+          "title": "Labeled issue #1611 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
           "points": 2
         }
       ]
     },
     {
-      "username": "abhisek",
+      "username": "AryaMourya",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/31844?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
       "role": "Contributor",
       "total_points": 7,
       "activity_breakdown": {
-        "PR merged": {
-          "count": 1,
-          "points": 5
-        },
         "PR opened": {
           "count": 1,
           "points": 2
+        },
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 2,
+          "points": 4
         }
       },
       "daily_activity": [
         {
-          "date": "2026-11-28",
-          "count": 1,
-          "points": 5
-        },
-        {
-          "date": "2026-11-27",
-          "count": 1,
-          "points": 2
+          "date": "2026-12-04",
+          "count": 4,
+          "points": 7
         }
       ],
       "activities": [
         {
-          "type": "PR merged",
-          "occured_at": "2026-11-28T06:31:10Z",
-          "title": "ci - Upgrade vet to v2 to adopt Supply Chain Security Checks",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8327",
-          "points": 5
+          "type": "PR opened",
+          "occured_at": "2026-12-04T15:57:59Z",
+          "title": "fix - correct Test Bench tutorial tooltip position",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1625",
+          "points": 2
         },
         {
-          "type": "PR opened",
-          "occured_at": "2026-11-27T18:52:26Z",
-          "title": "ci - Add vet v2 and lock GitHub Actions",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1607",
+          "type": "Issue opened",
+          "occured_at": "2026-12-04T15:11:52Z",
+          "title": "🐞 Bug - Fix final Test Bench tooltip positioning in simulator tutorial",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-04T15:11:53Z",
+          "title": "Labeled issue #1624 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-04T15:11:54Z",
+          "title": "Labeled issue #1624 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
           "points": 2
         }
       ]
@@ -1586,53 +1486,78 @@
       ]
     },
     {
-      "username": "Psykii22",
+      "username": "Goblin-24",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/189542486?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
       "role": "Contributor",
       "total_points": 5,
       "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        },
         "Issue opened": {
           "count": 1,
           "points": 1
         },
         "Issue labeled": {
-          "count": 1,
-          "points": 2
+          "count": 2,
+          "points": 4
         }
       },
       "daily_activity": [
         {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "count": 3,
           "points": 5
         }
       ],
       "activities": [
         {
-          "type": "PR opened",
-          "occured_at": "2026-11-27T12:26:26Z",
-          "title": "feat(verilog) - add optional VCD waveform dump to exported testbench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1602",
-          "points": 2
-        },
-        {
           "type": "Issue opened",
-          "occured_at": "2026-11-27T12:18:02Z",
-          "title": "feat(verilog) - add optional VCD waveform dump ($dumpfile / $dumpvars) to exported testbench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
+          "occured_at": "2026-12-03T22:37:11Z",
+          "title": "🐞 Bug - Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
           "points": 1
         },
         {
           "type": "Issue labeled",
-          "occured_at": "2026-11-27T12:18:03Z",
-          "title": "Labeled issue #1601 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
+          "occured_at": "2026-12-03T22:37:13Z",
+          "title": "Labeled issue #1623 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
           "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-03T22:37:14Z",
+          "title": "Labeled issue #1623 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "abhisek",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/31844?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR merged": {
+          "count": 1,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-28",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR merged",
+          "occured_at": "2026-11-28T06:31:10Z",
+          "title": "ci - Upgrade vet to v2 to adopt Supply Chain Security Checks",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8327",
+          "points": 5
         }
       ]
     },
@@ -1829,6 +1754,35 @@
           "occured_at": "2026-12-01T16:37:22Z",
           "title": "fix - add missing Avo controller for comment threads (#8347)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8404",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Abhishek-IITP",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/165031056?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-04",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-04T17:41:16Z",
+          "title": "fix(ui) - refine dashboard links and interaction cues",
+          "link": "https://github.com/CircuitVerse/community-dashboard/pull/283",
           "points": 2
         }
       ]

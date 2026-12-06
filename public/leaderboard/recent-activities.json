@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796446537217,
+  "updatedAt": 1796531630293,
   "groups": [
     [
       "2026-11-25",
@@ -1697,6 +1697,22 @@
           "points": 1
         },
         {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 5
+        },
+        {
           "username": "yashveer-1",
           "name": null,
           "title": "fix - resolve theme contrast for boolean table and input focus",
@@ -1710,22 +1726,6 @@
           "title": "fix(simulator) - cap fit-to-view zoom and remove red canvasArea background",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1558",
           "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 5
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "fix - update RBS collection lockfile so steep check stops hanging (#8194)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8227",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
           "points": 5
         },
         {
@@ -1811,8 +1811,125 @@
       ]
     ],
     [
+      "2026-12-05",
+      [
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix(v1) - stop InputGroups change event loop",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1626",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "🐞 Bug - 32-bit XOR gate outputs a negative number and breaks the Output",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1628",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #1628 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1628",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "fix(simulator) - keep Lite Mode toggle synced in mobile and desktop properties panel",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1627",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 2
+        },
+        {
+          "username": "Saniya-r-Shaikh",
+          "name": null,
+          "title": "fix - clamp all draggable panels within viewport on maximize",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1632",
+          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
+          "points": 2
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "🐞 Bug - Cut and Copy operations fail for selected wires in both v0 and v1",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1629",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 1
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "Labeled issue #1629 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1629",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 2
+        },
+        {
+          "username": "parth-9292",
+          "name": null,
+          "title": "Labeled issue #1629 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1629",
+          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
+          "points": 2
+        },
+        {
+          "username": "AryaMourya",
+          "name": null,
+          "title": "feat - add Back button to custom theme dialog",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1631",
+          "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
+          "points": 2
+        },
+        {
+          "username": "AryaMourya",
+          "name": null,
+          "title": "Feature - Custom Theme dialog has no Back button to return to the Select Theme list",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
+          "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
+          "points": 1
+        },
+        {
+          "username": "AryaMourya",
+          "name": null,
+          "title": "Labeled issue #1630 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
+          "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
+          "points": 2
+        }
+      ]
+    ],
+    [
       "2026-12-03",
       [
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "🐞 Bug - BitWidth +/- in v1 crashes with \"Maximum call stack size exceeded\"",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #1622 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #1622 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
         {
           "username": "yashveer-1",
           "name": null,
@@ -1843,30 +1960,6 @@
           "title": "Labeled issue #8428 - pending triage",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
           "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "🐞 Bug - BitWidth +/- in v1 crashes with \"Maximum call stack size exceeded\"",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 1
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Labeled issue #1622 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Labeled issue #1622 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
           "points": 2
         },
         {
@@ -1916,6 +2009,27 @@
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8435",
           "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
           "points": 2
+        }
+      ]
+    ],
+    [
+      "2026-11-29",
+      [
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Skip development seeds in production (#8341)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "Audiki",
+          "name": null,
+          "title": "Review on PR #8350",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
+          "avatar_url": "https://avatars.githubusercontent.com/u/202402238?v=4",
+          "points": 4
         }
       ]
     ],
@@ -2223,136 +2337,6 @@
           "title": "docs - clarify mux and demux descriptions",
           "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/548",
           "avatar_url": "https://avatars.githubusercontent.com/u/293795032?v=4",
-          "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-11-29",
-      [
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Skip development seeds in production (#8341)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "Audiki",
-          "name": null,
-          "title": "Review on PR #8350",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
-          "avatar_url": "https://avatars.githubusercontent.com/u/202402238?v=4",
-          "points": 4
-        }
-      ]
-    ],
-    [
-      "2026-11-22",
-      [
-        {
-          "username": "Goblin-24",
-          "name": null,
-          "title": "Performance - Browser UI freezes on cyclic circuits during simulation loop",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1575",
-          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-          "points": 1
-        },
-        {
-          "username": "Saniya-r-Shaikh",
-          "name": null,
-          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-          "points": 1
-        },
-        {
-          "username": "Saniya-r-Shaikh",
-          "name": null,
-          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-          "points": 1
-        },
-        {
-          "username": "Saniya-r-Shaikh",
-          "name": null,
-          "title": "Labeled issue #1576 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-          "points": 2
-        },
-        {
-          "username": "Saniya-r-Shaikh",
-          "name": null,
-          "title": "Labeled issue #1574 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-          "points": 2
-        },
-        {
-          "username": "Saniya-r-Shaikh",
-          "name": null,
-          "title": "Labeled issue #1574 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-          "points": 2
-        },
-        {
-          "username": "parth-9292",
-          "name": null,
-          "title": "🐞 Bug - ControlledInverter does not preserve tri-state behavior in Verilog export",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1577",
-          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
-          "points": 1
-        },
-        {
-          "username": "parth-9292",
-          "name": null,
-          "title": "Labeled issue #1577 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1577",
-          "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
-          "points": 2
-        },
-        {
-          "username": "Kushalv06",
-          "name": null,
-          "title": "🐞 Bug - Viewing group crashes when a member/mentor has profile picture in local development",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
-          "avatar_url": "https://avatars.githubusercontent.com/u/216526196?v=4",
-          "points": 1
-        },
-        {
-          "username": "Kushalv06",
-          "name": null,
-          "title": "Labeled issue #8220 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
-          "avatar_url": "https://avatars.githubusercontent.com/u/216526196?v=4",
-          "points": 2
-        },
-        {
-          "username": "Raunakxdev",
-          "name": null,
-          "title": "docs - improve Chapter 1 introduction readability",
-          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/547",
-          "avatar_url": "https://avatars.githubusercontent.com/u/293795032?v=4",
-          "points": 2
-        },
-        {
-          "username": "givemehat",
-          "name": null,
-          "title": "fix(testbench) - clear previous test resultValues when test or circuit changes (#1571)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1573",
-          "avatar_url": "https://avatars.githubusercontent.com/u/126698576?v=4",
-          "points": 2
-        },
-        {
-          "username": "givemehat",
-          "name": null,
-          "title": "fix(testbench) - reset test dialog title and type when circuit has no test (#1570)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1572",
-          "avatar_url": "https://avatars.githubusercontent.com/u/126698576?v=4",
           "points": 2
         }
       ]

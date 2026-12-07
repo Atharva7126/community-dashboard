@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1796531630268,
-  "lastFetchedAt": 1796531630268,
-  "startDate": "2025-12-06",
-  "endDate": "2026-12-06",
+  "updatedAt": 1796619230239,
+  "lastFetchedAt": 1796619230239,
+  "startDate": "2025-12-07",
+  "endDate": "2026-12-07",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -32431,19 +32431,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 222,
+      "total_points": 225,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 21,
+          "points": 21
+        },
+        "Issue labeled": {
+          "count": 29,
+          "points": 58
+        },
         "PR opened": {
           "count": 38,
           "points": 76
-        },
-        "Issue opened": {
-          "count": 20,
-          "points": 20
-        },
-        "Issue labeled": {
-          "count": 28,
-          "points": 56
         },
         "PR merged": {
           "count": 14,
@@ -32451,6 +32451,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-06",
+          "count": 2,
+          "points": 3
+        },
         {
           "date": "2026-12-05",
           "count": 3,
@@ -32678,6 +32683,20 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-06T17:22:43Z",
+          "title": "🐞 Bug - Decoder with BitWidth 31 or 32 gets the wrong number of outputs and crashes",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1634",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-06T17:22:44Z",
+          "title": "Labeled issue #1634 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1634",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-05T09:47:44Z",
@@ -72506,6 +72525,35 @@
           "title": "Feature Improve Login Page UI and Password Visibility Toggle",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/5387",
           "points": 1
+        }
+      ]
+    },
+    {
+      "username": "yashagarwal6",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/235240049?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-06",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-06T23:51:14Z",
+          "title": "fix - correct simulator Node property types (#1419)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1637",
+          "points": 2
         }
       ]
     },

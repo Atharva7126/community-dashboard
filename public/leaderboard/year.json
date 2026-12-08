@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1796619230239,
-  "lastFetchedAt": 1796619230239,
-  "startDate": "2025-12-07",
-  "endDate": "2026-12-07",
+  "updatedAt": 1796719820163,
+  "lastFetchedAt": 1796719820163,
+  "startDate": "2025-12-08",
+  "endDate": "2026-12-08",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -32431,8 +32431,12 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 225,
+      "total_points": 227,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 39,
+          "points": 78
+        },
         "Issue opened": {
           "count": 21,
           "points": 21
@@ -32441,16 +32445,17 @@
           "count": 29,
           "points": 58
         },
-        "PR opened": {
-          "count": 38,
-          "points": 76
-        },
         "PR merged": {
           "count": 14,
           "points": 70
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-07",
+          "count": 1,
+          "points": 2
+        },
         {
           "date": "2026-12-06",
           "count": 2,
@@ -32683,6 +32688,13 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-07T19:50:38Z",
+          "title": "fix - cap decoder and plexer widths at 10",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1639",
+          "points": 2
+        },
         {
           "type": "Issue opened",
           "occured_at": "2026-12-06T17:22:43Z",
@@ -33404,19 +33416,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 217,
+      "total_points": 220,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 34,
+          "points": 34
+        },
+        "Issue labeled": {
+          "count": 23,
+          "points": 46
+        },
         "PR opened": {
           "count": 40,
           "points": 80
-        },
-        "Issue opened": {
-          "count": 33,
-          "points": 33
-        },
-        "Issue labeled": {
-          "count": 22,
-          "points": 44
         },
         "PR merged": {
           "count": 12,
@@ -33424,6 +33436,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 2,
+          "points": 3
+        },
         {
           "date": "2026-12-03",
           "count": 4,
@@ -33681,6 +33698,20 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T06:49:43Z",
+          "title": "🐞Bug - v1 Unbounded undo backup history in scheduleBackup causes memory growth on large circuits",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1640",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T06:49:45Z",
+          "title": "Labeled issue #1640 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1640",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-03T10:44:13Z",
@@ -68019,6 +68050,53 @@
       ]
     },
     {
+      "username": "devrajbando",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/155350461?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-07",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-07T17:13:20Z",
+          "title": "🐞 Bug Comment creation no longer notifies CommentSubscription subscribers",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8447",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-07T17:13:22Z",
+          "title": "Labeled issue #8447 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8447",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-07T17:13:23Z",
+          "title": "Labeled issue #8447 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8447",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "karthik120710",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/91374842?v=4",
@@ -72525,6 +72603,93 @@
           "title": "Feature Improve Login Page UI and Password Visibility Toggle",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/5387",
           "points": 1
+        }
+      ]
+    },
+    {
+      "username": "bandi-sravan",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/212479290?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-07",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-07T17:58:04Z",
+          "title": "Fix incorrect lastmod values in user project sitemaps",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8448",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "shiragemalashri-shri",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/250943390?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-07",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-07T10:16:09Z",
+          "title": "Fix 32-bit XOR gate unsigned integer overflow (#1628)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1638",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "chaitijain593-prog",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/238953255?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-07",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-07T07:40:22Z",
+          "title": "fix - remove missing UsersController routes (#7538)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8446",
+          "points": 2
         }
       ]
     },

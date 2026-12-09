@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1796719820163,
-  "lastFetchedAt": 1796719820163,
-  "startDate": "2025-12-08",
-  "endDate": "2026-12-08",
+  "updatedAt": 1796804042773,
+  "lastFetchedAt": 1796804042773,
+  "startDate": "2025-12-09",
+  "endDate": "2026-12-09",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -32431,19 +32431,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 227,
+      "total_points": 230,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 22,
+          "points": 22
+        },
+        "Issue labeled": {
+          "count": 30,
+          "points": 60
+        },
         "PR opened": {
           "count": 39,
           "points": 78
-        },
-        "Issue opened": {
-          "count": 21,
-          "points": 21
-        },
-        "Issue labeled": {
-          "count": 29,
-          "points": 58
         },
         "PR merged": {
           "count": 14,
@@ -32451,6 +32451,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 2,
+          "points": 3
+        },
         {
           "date": "2026-12-07",
           "count": 1,
@@ -32688,6 +32693,20 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T15:30:39Z",
+          "title": "🐞 Bug - API login and password-forgot crash for non-JSON bodies (Rack - - Attack json_params)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8451",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T15:30:40Z",
+          "title": "Labeled issue #8451 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8451",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-07T19:50:38Z",
@@ -50438,6 +50457,232 @@
       ]
     },
     {
+      "username": "Saniya-r-Shaikh",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
+      "role": "Contributor",
+      "total_points": 39,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 7,
+          "points": 7
+        },
+        "Issue labeled": {
+          "count": 10,
+          "points": 20
+        },
+        "PR opened": {
+          "count": 6,
+          "points": 12
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5,
+          "points": 8
+        },
+        {
+          "date": "2026-11-04",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-11-02",
+          "count": 4,
+          "points": 7
+        },
+        {
+          "date": "2026-03-01",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-02-16",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T17:17:04Z",
+          "title": "🐞 Bug - TestBench allows creating a test with zero outputs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1642",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T17:17:05Z",
+          "title": "Labeled issue #1642 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1642",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T17:17:06Z",
+          "title": "Labeled issue #1642 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1642",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-05T20:04:25Z",
+          "title": "fix - clamp all draggable panels within viewport on maximize",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1632",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-01T14:02:49Z",
+          "title": "fix(testbench) - sync outputs for groups with zero outputs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T14:29:42Z",
+          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T08:11:16Z",
+          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T14:29:44Z",
+          "title": "Labeled issue #1576 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T08:11:17Z",
+          "title": "Labeled issue #1574 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T08:11:18Z",
+          "title": "Labeled issue #1574 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-04T11:50:51Z",
+          "title": "fix(ui) - default empty project name to \"Untitled\" on blur",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1506",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-04T09:10:29Z",
+          "title": "🐞 Bug - Clearing the project name leaves it empty instead of defaulting to \"Untitled\"",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-04T09:10:31Z",
+          "title": "Labeled issue #1505 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-02T22:11:51Z",
+          "title": "fix(ui) - allow clearing circuit name field and apply \"Untitled\" fallback on blur",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1500",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-02T21:18:08Z",
+          "title": "🐞 Bug - Circuit name resets to \"Untitled\" on every keystroke, so the field cannot be cleared",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-02T21:18:09Z",
+          "title": "Labeled issue #1499 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-02T21:18:10Z",
+          "title": "Labeled issue #1499 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-03-01T18:40:45Z",
+          "title": "Implement auto-incrementing suffixes for duplicate project and circuit names",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7107",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-03-01T09:08:12Z",
+          "title": "Feature - Auto-Increment Circuit and Project Names to Prevent Duplicates",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/7102",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-03-01T09:08:13Z",
+          "title": "Labeled issue #7102 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/7102",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-02-16T21:07:54Z",
+          "title": "Add active state highlighting for navbar items",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/6918",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-02-16T11:49:51Z",
+          "title": "Feature - Improve Navbar UX by Highlighting Active Navigation Item",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6915",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-02-16T11:49:52Z",
+          "title": "Labeled issue #6915 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6915",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "Ayush1169",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/188789872?v=4",
@@ -51887,206 +52132,6 @@
           "title": "Fallback email/URL mechanism and sms intent",
           "link": "https://github.com/CircuitVerse/mobile-app/pull/319",
           "points": 5
-        }
-      ]
-    },
-    {
-      "username": "Saniya-r-Shaikh",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-      "role": "Contributor",
-      "total_points": 34,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 6,
-          "points": 12
-        },
-        "Issue opened": {
-          "count": 6,
-          "points": 6
-        },
-        "Issue labeled": {
-          "count": 8,
-          "points": 16
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-05",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-12-01",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 5,
-          "points": 8
-        },
-        {
-          "date": "2026-11-04",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-11-02",
-          "count": 4,
-          "points": 7
-        },
-        {
-          "date": "2026-03-01",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-02-16",
-          "count": 3,
-          "points": 5
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-05T20:04:25Z",
-          "title": "fix - clamp all draggable panels within viewport on maximize",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1632",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-01T14:02:49Z",
-          "title": "fix(testbench) - sync outputs for groups with zero outputs",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T14:29:42Z",
-          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T08:11:16Z",
-          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T14:29:44Z",
-          "title": "Labeled issue #1576 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:17Z",
-          "title": "Labeled issue #1574 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:18Z",
-          "title": "Labeled issue #1574 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-04T11:50:51Z",
-          "title": "fix(ui) - default empty project name to \"Untitled\" on blur",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1506",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-04T09:10:29Z",
-          "title": "🐞 Bug - Clearing the project name leaves it empty instead of defaulting to \"Untitled\"",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-04T09:10:31Z",
-          "title": "Labeled issue #1505 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-02T22:11:51Z",
-          "title": "fix(ui) - allow clearing circuit name field and apply \"Untitled\" fallback on blur",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1500",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-02T21:18:08Z",
-          "title": "🐞 Bug - Circuit name resets to \"Untitled\" on every keystroke, so the field cannot be cleared",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-02T21:18:09Z",
-          "title": "Labeled issue #1499 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-02T21:18:10Z",
-          "title": "Labeled issue #1499 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-03-01T18:40:45Z",
-          "title": "Implement auto-incrementing suffixes for duplicate project and circuit names",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7107",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-03-01T09:08:12Z",
-          "title": "Feature - Auto-Increment Circuit and Project Names to Prevent Duplicates",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/7102",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-03-01T09:08:13Z",
-          "title": "Labeled issue #7102 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/7102",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-02-16T21:07:54Z",
-          "title": "Add active state highlighting for navbar items",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/6918",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-02-16T11:49:51Z",
-          "title": "Feature - Improve Navbar UX by Highlighting Active Navigation Item",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6915",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-02-16T11:49:52Z",
-          "title": "Labeled issue #6915 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6915",
-          "points": 2
         }
       ]
     },
@@ -71245,6 +71290,46 @@
           "title": "Review on PR #5367",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/5367",
           "points": 4
+        }
+      ]
+    },
+    {
+      "username": "masrulmallick014-cpu",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/284854639?v=4",
+      "role": "Contributor",
+      "total_points": 3,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 2,
+          "points": 3
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T13:27:03Z",
+          "title": "🐞 Bug - Timing Diagram size buttons donot work, and the panel does not hide in Layout Mode",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1641",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T13:27:05Z",
+          "title": "Labeled issue #1641 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1641",
+          "points": 2
         }
       ]
     },

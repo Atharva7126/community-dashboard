@@ -1,8 +1,8 @@
 {
   "period": "month",
-  "updatedAt": 1796719820188,
-  "startDate": "2026-11-08",
-  "endDate": "2026-12-08",
+  "updatedAt": 1796804042798,
+  "startDate": "2026-11-09",
+  "endDate": "2026-12-09",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -1886,19 +1886,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 67,
+      "total_points": 70,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 10,
+          "points": 10
+        },
+        "Issue labeled": {
+          "count": 13,
+          "points": 26
+        },
         "PR opened": {
           "count": 7,
           "points": 14
-        },
-        "Issue opened": {
-          "count": 9,
-          "points": 9
-        },
-        "Issue labeled": {
-          "count": 12,
-          "points": 24
         },
         "PR merged": {
           "count": 4,
@@ -1906,6 +1906,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 2,
+          "points": 3
+        },
         {
           "date": "2026-12-07",
           "count": 1,
@@ -1978,6 +1983,20 @@
         }
       ],
       "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T15:30:39Z",
+          "title": "🐞 Bug - API login and password-forgot crash for non-JSON bodies (Rack - - Attack json_params)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8451",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T15:30:40Z",
+          "title": "Labeled issue #8451 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8451",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-07T19:50:38Z",
@@ -3393,6 +3412,121 @@
       ]
     },
     {
+      "username": "Saniya-r-Shaikh",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
+      "role": "Contributor",
+      "total_points": 17,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 3,
+          "points": 3
+        },
+        "Issue labeled": {
+          "count": 5,
+          "points": 10
+        },
+        "PR opened": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-11-22",
+          "count": 5,
+          "points": 8
+        }
+      ],
+      "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T17:17:04Z",
+          "title": "🐞 Bug - TestBench allows creating a test with zero outputs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1642",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T17:17:05Z",
+          "title": "Labeled issue #1642 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1642",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T17:17:06Z",
+          "title": "Labeled issue #1642 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1642",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-05T20:04:25Z",
+          "title": "fix - clamp all draggable panels within viewport on maximize",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1632",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-01T14:02:49Z",
+          "title": "fix(testbench) - sync outputs for groups with zero outputs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T14:29:42Z",
+          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T08:11:16Z",
+          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T14:29:44Z",
+          "title": "Labeled issue #1576 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T08:11:17Z",
+          "title": "Labeled issue #1574 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T08:11:18Z",
+          "title": "Labeled issue #1574 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "naman79820",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
@@ -3449,184 +3583,6 @@
           "title": "Review on PR #8165",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8165",
           "points": 4
-        }
-      ]
-    },
-    {
-      "username": "Psykii22",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/189542486?v=4",
-      "role": "Contributor",
-      "total_points": 12,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 3,
-          "points": 6
-        },
-        "Issue opened": {
-          "count": 2,
-          "points": 2
-        },
-        "Issue labeled": {
-          "count": 2,
-          "points": 4
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-27",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-11-26",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-11-08",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-27T12:26:26Z",
-          "title": "feat(verilog) - add optional VCD waveform dump to exported testbench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1602",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-27T12:18:02Z",
-          "title": "feat(verilog) - add optional VCD waveform dump ($dumpfile / $dumpvars) to exported testbench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-27T12:18:03Z",
-          "title": "Labeled issue #1601 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-26T19:24:10Z",
-          "title": "Feat/verilog wasm linting",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1600",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-26T19:13:03Z",
-          "title": "feat(verilog) - add real-time in-browser Verilog linting with VS Code-style diagnostics",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1599",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-26T19:13:05Z",
-          "title": "Labeled issue #1599 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1599",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-08T09:34:29Z",
-          "title": "feat - add Verilog export support for arithmetic modules",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1527",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Saniya-r-Shaikh",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-      "role": "Contributor",
-      "total_points": 12,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 2,
-          "points": 4
-        },
-        "Issue opened": {
-          "count": 2,
-          "points": 2
-        },
-        "Issue labeled": {
-          "count": 3,
-          "points": 6
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-05",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-12-01",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 5,
-          "points": 8
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-05T20:04:25Z",
-          "title": "fix - clamp all draggable panels within viewport on maximize",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1632",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-01T14:02:49Z",
-          "title": "fix(testbench) - sync outputs for groups with zero outputs",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T14:29:42Z",
-          "title": "🐞 Bug - TestBench panel spawns partially off-screen when opened near the bottom of the simulator",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T08:11:16Z",
-          "title": "🐞 Bug - Newly added output not synced to existing tests that were created with zero outputs in TestBench",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T14:29:44Z",
-          "title": "Labeled issue #1576 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:17Z",
-          "title": "Labeled issue #1574 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T08:11:18Z",
-          "title": "Labeled issue #1574 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
-          "points": 2
         }
       ]
     },
@@ -3772,6 +3728,83 @@
           "occured_at": "2026-11-15T17:38:22Z",
           "title": "fix(users) - avoid calling signed_id on unpersisted profile picture blobs (#8174)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8182",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Psykii22",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/189542486?v=4",
+      "role": "Contributor",
+      "total_points": 10,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 4
+        },
+        "Issue opened": {
+          "count": 2,
+          "points": 2
+        },
+        "Issue labeled": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-27",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-11-26",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-27T12:26:26Z",
+          "title": "feat(verilog) - add optional VCD waveform dump to exported testbench",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1602",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-27T12:18:02Z",
+          "title": "feat(verilog) - add optional VCD waveform dump ($dumpfile / $dumpvars) to exported testbench",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-27T12:18:03Z",
+          "title": "Labeled issue #1601 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-26T19:24:10Z",
+          "title": "Feat/verilog wasm linting",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1600",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-26T19:13:03Z",
+          "title": "feat(verilog) - add real-time in-browser Verilog linting with VS Code-style diagnostics",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1599",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-26T19:13:05Z",
+          "title": "Labeled issue #1599 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1599",
           "points": 2
         }
       ]
@@ -4720,6 +4753,46 @@
       ]
     },
     {
+      "username": "masrulmallick014-cpu",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/284854639?v=4",
+      "role": "Contributor",
+      "total_points": 3,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-08",
+          "count": 2,
+          "points": 3
+        }
+      ],
+      "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-08T13:27:03Z",
+          "title": "🐞 Bug - Timing Diagram size buttons donot work, and the panel does not hide in Layout Mode",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1641",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-08T13:27:05Z",
+          "title": "Labeled issue #1641 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1641",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "kalfasg",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/185780088?v=4",
@@ -4813,35 +4886,6 @@
           "occured_at": "2026-11-10T01:32:10Z",
           "title": "fix - show error view with retry when featured projects fail to load (#84)",
           "link": "https://github.com/CircuitVerse/mobile-app/pull/684",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "motalib6",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/212304150?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-08",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-08T14:46:22Z",
-          "title": "feat - add central logging system with leveled logs (#630)",
-          "link": "https://github.com/CircuitVerse/mobile-app/pull/683",
           "points": 2
         }
       ]
@@ -5277,35 +5321,6 @@
           "occured_at": "2026-11-10T23:35:07Z",
           "title": "Allow deployment-specific Sidekiq Redis network timeouts",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8160",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "yashaswit24-source",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/304998064?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-09",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-09T07:36:35Z",
-          "title": "Fix HTML lang attribute formatting",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8141",
           "points": 2
         }
       ]

@@ -1,8 +1,8 @@
 {
   "period": "month",
-  "updatedAt": 1796903287350,
-  "startDate": "2026-11-10",
-  "endDate": "2026-12-10",
+  "updatedAt": 1796992328817,
+  "startDate": "2026-11-11",
+  "endDate": "2026-12-11",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -1156,23 +1156,394 @@
       ]
     },
     {
+      "username": "Me-Priyank",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+      "role": "Contributor",
+      "total_points": 103,
+      "activity_breakdown": {
+        "Review submitted": {
+          "count": 19,
+          "points": 76
+        },
+        "Issue closed": {
+          "count": 20,
+          "points": 20
+        },
+        "PR merged": {
+          "count": 1,
+          "points": 5
+        },
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 6,
+          "points": 15
+        },
+        {
+          "date": "2026-11-26",
+          "count": 6,
+          "points": 16
+        },
+        {
+          "date": "2026-11-25",
+          "count": 2,
+          "points": 6
+        },
+        {
+          "date": "2026-11-24",
+          "count": 6,
+          "points": 15
+        },
+        {
+          "date": "2026-11-21",
+          "count": 4,
+          "points": 10
+        },
+        {
+          "date": "2026-11-20",
+          "count": 6,
+          "points": 15
+        },
+        {
+          "date": "2026-11-19",
+          "count": 1,
+          "points": 1
+        },
+        {
+          "date": "2026-11-16",
+          "count": 2,
+          "points": 5
+        },
+        {
+          "date": "2026-11-14",
+          "count": 3,
+          "points": 6
+        },
+        {
+          "date": "2026-11-13",
+          "count": 4,
+          "points": 10
+        },
+        {
+          "date": "2026-11-12",
+          "count": 1,
+          "points": 4
+        }
+      ],
+      "activities": [
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-11T11:23:41Z",
+          "title": "Review on PR #1639",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1639",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-11T10:56:30Z",
+          "title": "Review on PR #1627",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1627",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-11T10:37:49Z",
+          "title": "Review on PR #1645",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1645",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-11T11:23:56Z",
+          "title": "Closed issue #1634 - 🐞 Bug - Decoder with BitWidth 31 or 32 gets the wrong number of outputs and crashes",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1634",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-11T10:38:03Z",
+          "title": "Closed issue #1644 - 🐞 Bug - Clock Enabled toggle shows ON after the Properties panel re-renders, even when the clock is off",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1644",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-11T11:03:45Z",
+          "title": "Closed issue #1623 - 🐞 Bug - Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view and desktop",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
+          "points": 1
+        },
+        {
+          "type": "PR merged",
+          "occured_at": "2026-11-26T11:45:24Z",
+          "title": "fix(ci) - harden desktop build workflow for fork pull requests",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1591",
+          "points": 5
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-26T12:37:12Z",
+          "title": "Review on PR #1585",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1585",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-26T12:35:56Z",
+          "title": "Review on PR #1588",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1588",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-26T12:12:03Z",
+          "title": "Closed issue #1583 - DX - Isolate Vite dependency cache for v0 and v1 simulator versions",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1583",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-26T12:46:57Z",
+          "title": "Closed issue #1587 - 🐞 Bug - Verilog Power loses output bits when computing large powers",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1587",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-26T12:56:04Z",
+          "title": "Closed issue #1378 - 🐞 Bug - 404 error after clicking keep editing circuit after saving",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1378",
+          "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-25T17:19:58Z",
+          "title": "fix(ci) - harden desktop build workflow for fork pull requests",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1591",
+          "points": 2
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-25T18:13:53Z",
+          "title": "Review on PR #1584",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1584",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-24T07:33:32Z",
+          "title": "Review on PR #1568",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1568",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-24T07:37:25Z",
+          "title": "Review on PR #1258",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1258",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-24T07:23:53Z",
+          "title": "Review on PR #1558",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1558",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-24T07:25:03Z",
+          "title": "Closed issue #1547 - 🐞 Bug - Red bar appears on canvas edge and extreme over-zoom occurs when using Fit to View (F) on small selection",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1547",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-24T10:57:59Z",
+          "title": "Closed issue #1567 - 🐞 Bug - Failed undo/redo restoration changes history and leaves simulator state inconsistent",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1567",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-24T07:40:12Z",
+          "title": "Closed issue #1257 - 🐞 Bug - Draggable panels (Circuit Elements, Properties, TestBench, Timing Diagram) go beyond top navbar and get stuck",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1257",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-21T16:55:30Z",
+          "title": "Review on PR #1566",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1566",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-21T16:18:42Z",
+          "title": "Review on PR #1549",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1549",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-21T17:01:34Z",
+          "title": "Closed issue #1565 - 🐞 Bug - Verilog multiplier produces incorrect results for large operands in v0 and v1",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1565",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-21T16:45:46Z",
+          "title": "Closed issue #1541 - Potential v1 auto-layout issue - downstream devices collapse into the same layer after a feedback loop",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1541",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-20T18:06:24Z",
+          "title": "Review on PR #1276",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1276",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-20T17:30:59Z",
+          "title": "Review on PR #1561",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1561",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-20T15:44:29Z",
+          "title": "Review on PR #1564",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1564",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-20T17:31:14Z",
+          "title": "Closed issue #1560 - 🐞 Bug - Counter Verilog export ignores Clock when generating the Zero output",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1560",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-20T15:44:46Z",
+          "title": "Closed issue #1563 - 🐞 Bug - BitSelector wraps out-of-range indices modulo 32 and disagrees with Verilog export",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1563",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-20T18:16:28Z",
+          "title": "Closed issue #1275 - 🐞 Bug - Multiple circuit tabs overlap issue",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1275",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-19T11:48:09Z",
+          "title": "Closed issue #1542 - 🐞 Bug - Typo in PropertiesPanel prop name panleBodyData across desktop and child components",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1542",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-16T17:11:06Z",
+          "title": "Review on PR #1539",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1539",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-16T17:11:21Z",
+          "title": "Closed issue #1538 - 🐞 Bug - LSB/MSB Verilog export returns incorrect bit positions and leaves valid output undriven",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1538",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-14T07:38:32Z",
+          "title": "Review on PR #1536",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1536",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-14T15:58:24Z",
+          "title": "Closed issue #1511 - 🐞 Bug - ConstantVal double-click does not update connected outputs when Clock Enabled is off",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1511",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-14T07:38:46Z",
+          "title": "Closed issue #1535 - 🐞 Bug - Decoder Verilog export passes an unsupported width parameter",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1535",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-13T06:11:45Z",
+          "title": "Review on PR #1513",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1513",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-13T06:22:11Z",
+          "title": "Review on PR #1534",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1534",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-13T06:31:09Z",
+          "title": "Closed issue #1531 - 🐞 Bug - PriorityEncoder Verilog export omits lower-priority inputs and inverts the valid output",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1531",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-13T06:14:31Z",
+          "title": "Closed issue #1504 - 🐞 Bug - Themes dialog dot and Custom Theme apply behave incorrectly",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1504",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-12T08:22:03Z",
+          "title": "Review on PR #1513",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1513",
+          "points": 4
+        }
+      ]
+    },
+    {
       "username": "Somilg11",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/142201449?v=4",
       "role": "Contributor",
-      "total_points": 101,
+      "total_points": 96,
       "activity_breakdown": {
         "PR opened": {
-          "count": 10,
-          "points": 20
+          "count": 9,
+          "points": 18
         },
         "Issue opened": {
-          "count": 11,
-          "points": 11
+          "count": 10,
+          "points": 10
         },
         "Issue labeled": {
-          "count": 15,
-          "points": 30
+          "count": 14,
+          "points": 28
         },
         "PR merged": {
           "count": 8,
@@ -1237,11 +1608,6 @@
         },
         {
           "date": "2026-11-11",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-11-10",
           "count": 3,
           "points": 5
         }
@@ -1533,351 +1899,6 @@
           "title": "Labeled issue #8167 - pending triage",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8167",
           "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T13:17:51Z",
-          "title": "fix - preserve search sort when reselecting resource (#8148)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8150",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-10T12:37:49Z",
-          "title": "🐞 Bug - Reselecting the current search resource resets the selected sort order",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8148",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-10T12:37:51Z",
-          "title": "Labeled issue #8148 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8148",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Me-Priyank",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
-      "role": "Contributor",
-      "total_points": 88,
-      "activity_breakdown": {
-        "PR merged": {
-          "count": 1,
-          "points": 5
-        },
-        "Review submitted": {
-          "count": 16,
-          "points": 64
-        },
-        "Issue closed": {
-          "count": 17,
-          "points": 17
-        },
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-26",
-          "count": 6,
-          "points": 16
-        },
-        {
-          "date": "2026-11-25",
-          "count": 2,
-          "points": 6
-        },
-        {
-          "date": "2026-11-24",
-          "count": 6,
-          "points": 15
-        },
-        {
-          "date": "2026-11-21",
-          "count": 4,
-          "points": 10
-        },
-        {
-          "date": "2026-11-20",
-          "count": 6,
-          "points": 15
-        },
-        {
-          "date": "2026-11-19",
-          "count": 1,
-          "points": 1
-        },
-        {
-          "date": "2026-11-16",
-          "count": 2,
-          "points": 5
-        },
-        {
-          "date": "2026-11-14",
-          "count": 3,
-          "points": 6
-        },
-        {
-          "date": "2026-11-13",
-          "count": 4,
-          "points": 10
-        },
-        {
-          "date": "2026-11-12",
-          "count": 1,
-          "points": 4
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR merged",
-          "occured_at": "2026-11-26T11:45:24Z",
-          "title": "fix(ci) - harden desktop build workflow for fork pull requests",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1591",
-          "points": 5
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-26T12:37:12Z",
-          "title": "Review on PR #1585",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1585",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-26T12:35:56Z",
-          "title": "Review on PR #1588",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1588",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-26T12:12:03Z",
-          "title": "Closed issue #1583 - DX - Isolate Vite dependency cache for v0 and v1 simulator versions",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1583",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-26T12:46:57Z",
-          "title": "Closed issue #1587 - 🐞 Bug - Verilog Power loses output bits when computing large powers",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1587",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-26T12:56:04Z",
-          "title": "Closed issue #1378 - 🐞 Bug - 404 error after clicking keep editing circuit after saving",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1378",
-          "points": 1
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-25T17:19:58Z",
-          "title": "fix(ci) - harden desktop build workflow for fork pull requests",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1591",
-          "points": 2
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-25T18:13:53Z",
-          "title": "Review on PR #1584",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1584",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-24T07:33:32Z",
-          "title": "Review on PR #1568",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1568",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-24T07:37:25Z",
-          "title": "Review on PR #1258",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1258",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-24T07:23:53Z",
-          "title": "Review on PR #1558",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1558",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-24T07:25:03Z",
-          "title": "Closed issue #1547 - 🐞 Bug - Red bar appears on canvas edge and extreme over-zoom occurs when using Fit to View (F) on small selection",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1547",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-24T10:57:59Z",
-          "title": "Closed issue #1567 - 🐞 Bug - Failed undo/redo restoration changes history and leaves simulator state inconsistent",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1567",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-24T07:40:12Z",
-          "title": "Closed issue #1257 - 🐞 Bug - Draggable panels (Circuit Elements, Properties, TestBench, Timing Diagram) go beyond top navbar and get stuck",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1257",
-          "points": 1
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-21T16:55:30Z",
-          "title": "Review on PR #1566",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1566",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-21T16:18:42Z",
-          "title": "Review on PR #1549",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1549",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-21T17:01:34Z",
-          "title": "Closed issue #1565 - 🐞 Bug - Verilog multiplier produces incorrect results for large operands in v0 and v1",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1565",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-21T16:45:46Z",
-          "title": "Closed issue #1541 - Potential v1 auto-layout issue - downstream devices collapse into the same layer after a feedback loop",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1541",
-          "points": 1
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-20T18:06:24Z",
-          "title": "Review on PR #1276",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1276",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-20T17:30:59Z",
-          "title": "Review on PR #1561",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1561",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-20T15:44:29Z",
-          "title": "Review on PR #1564",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1564",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-20T17:31:14Z",
-          "title": "Closed issue #1560 - 🐞 Bug - Counter Verilog export ignores Clock when generating the Zero output",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1560",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-20T15:44:46Z",
-          "title": "Closed issue #1563 - 🐞 Bug - BitSelector wraps out-of-range indices modulo 32 and disagrees with Verilog export",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1563",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-20T18:16:28Z",
-          "title": "Closed issue #1275 - 🐞 Bug - Multiple circuit tabs overlap issue",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1275",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-19T11:48:09Z",
-          "title": "Closed issue #1542 - 🐞 Bug - Typo in PropertiesPanel prop name panleBodyData across desktop and child components",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1542",
-          "points": 1
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-16T17:11:06Z",
-          "title": "Review on PR #1539",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1539",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-16T17:11:21Z",
-          "title": "Closed issue #1538 - 🐞 Bug - LSB/MSB Verilog export returns incorrect bit positions and leaves valid output undriven",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1538",
-          "points": 1
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-14T07:38:32Z",
-          "title": "Review on PR #1536",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1536",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-14T15:58:24Z",
-          "title": "Closed issue #1511 - 🐞 Bug - ConstantVal double-click does not update connected outputs when Clock Enabled is off",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1511",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-14T07:38:46Z",
-          "title": "Closed issue #1535 - 🐞 Bug - Decoder Verilog export passes an unsupported width parameter",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1535",
-          "points": 1
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-13T06:11:45Z",
-          "title": "Review on PR #1513",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1513",
-          "points": 4
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-13T06:22:11Z",
-          "title": "Review on PR #1534",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1534",
-          "points": 4
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-13T06:31:09Z",
-          "title": "Closed issue #1531 - 🐞 Bug - PriorityEncoder Verilog export omits lower-priority inputs and inverts the valid output",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1531",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-13T06:14:31Z",
-          "title": "Closed issue #1504 - 🐞 Bug - Themes dialog dot and Custom Theme apply behave incorrectly",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1504",
-          "points": 1
-        },
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-11-12T08:22:03Z",
-          "title": "Review on PR #1513",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1513",
-          "points": 4
         }
       ]
     },
@@ -1886,11 +1907,15 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 75,
+      "total_points": 85,
       "activity_breakdown": {
         "PR opened": {
           "count": 9,
           "points": 18
+        },
+        "PR merged": {
+          "count": 6,
+          "points": 30
         },
         "Issue opened": {
           "count": 11,
@@ -1899,10 +1924,6 @@
         "Issue labeled": {
           "count": 13,
           "points": 26
-        },
-        "PR merged": {
-          "count": 4,
-          "points": 20
         }
       },
       "daily_activity": [
@@ -1910,6 +1931,11 @@
           "date": "2026-12-10",
           "count": 3,
           "points": 5
+        },
+        {
+          "date": "2026-12-11",
+          "count": 2,
+          "points": 10
         },
         {
           "date": "2026-12-09",
@@ -1996,6 +2022,27 @@
           "points": 2
         },
         {
+          "type": "PR merged",
+          "occured_at": "2026-12-11T10:38:01Z",
+          "title": "fix - keep Clock Enabled toggle in sync with the clock state (#1644)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1645",
+          "points": 5
+        },
+        {
+          "type": "PR merged",
+          "occured_at": "2026-12-11T11:23:55Z",
+          "title": "fix - cap decoder and plexer widths at 10",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1639",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-10T07:54:40Z",
+          "title": "🐞 Bug - Clock Enabled toggle shows ON after the Properties panel re-renders, even when the clock is off",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1644",
+          "points": 1
+        },
+        {
           "type": "PR opened",
           "occured_at": "2026-12-09T18:24:45Z",
           "title": "fix - bump avo, image_processing, oauth2 and websocket-driver for bundler-audit (#8457)",
@@ -2008,13 +2055,6 @@
           "title": "fix - handle non-JSON bodies in Rack - - Attack json_params (#8451)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8453",
           "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-10T07:54:40Z",
-          "title": "🐞 Bug - Clock Enabled toggle shows ON after the Properties panel re-renders, even when the clock is off",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1644",
-          "points": 1
         },
         {
           "type": "Issue opened",
@@ -2254,15 +2294,15 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 61,
+      "total_points": 58,
       "activity_breakdown": {
         "PR opened": {
-          "count": 9,
-          "points": 18
+          "count": 8,
+          "points": 16
         },
         "Issue opened": {
-          "count": 11,
-          "points": 11
+          "count": 10,
+          "points": 10
         },
         "Issue labeled": {
           "count": 11,
@@ -2333,11 +2373,6 @@
           "date": "2026-11-14",
           "count": 1,
           "points": 5
-        },
-        {
-          "date": "2026-11-11",
-          "count": 2,
-          "points": 3
         }
       ],
       "activities": [
@@ -2557,20 +2592,6 @@
           "title": "fix(simulator) - update outputs after ConstantVal double-click",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1512",
           "points": 5
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-11T10:41:03Z",
-          "title": "perf - optimize group dragging for multiple selections",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1529",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-11T10:34:50Z",
-          "title": "Performance - Eliminate Redundant Drag Operations During Multi-Selection in Vue Simulator",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1528",
-          "points": 1
         }
       ]
     },
@@ -2579,8 +2600,12 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
       "role": "Contributor",
-      "total_points": 45,
+      "total_points": 50,
       "activity_breakdown": {
+        "PR merged": {
+          "count": 3,
+          "points": 15
+        },
         "PR opened": {
           "count": 4,
           "points": 8
@@ -2592,13 +2617,14 @@
         "Issue labeled": {
           "count": 10,
           "points": 20
-        },
-        "PR merged": {
-          "count": 2,
-          "points": 10
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 1,
+          "points": 5
+        },
         {
           "date": "2026-12-05",
           "count": 1,
@@ -2651,6 +2677,13 @@
         }
       ],
       "activities": [
+        {
+          "type": "PR merged",
+          "occured_at": "2026-12-11T11:03:43Z",
+          "title": "fix(simulator) - keep Lite Mode toggle synced in mobile and desktop properties panel",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1627",
+          "points": 5
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-05T12:59:17Z",
@@ -2819,8 +2852,16 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/224918778?v=4",
       "role": "Contributor",
-      "total_points": 42,
+      "total_points": 47,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 6,
+          "points": 6
+        },
+        "Issue labeled": {
+          "count": 9,
+          "points": 18
+        },
         "PR opened": {
           "count": 9,
           "points": 18
@@ -2828,17 +2869,14 @@
         "PR merged": {
           "count": 1,
           "points": 5
-        },
-        "Issue opened": {
-          "count": 5,
-          "points": 5
-        },
-        "Issue labeled": {
-          "count": 7,
-          "points": 14
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 3,
+          "points": 5
+        },
         {
           "date": "2026-12-01",
           "count": 1,
@@ -2886,6 +2924,27 @@
         }
       ],
       "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-11T05:25:42Z",
+          "title": "🐞 Bug - Private projects can be submitted to contests, but other users can't view them",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8469",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-11T05:25:43Z",
+          "title": "Labeled issue #8469 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8469",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-11T05:25:44Z",
+          "title": "Labeled issue #8469 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8469",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-01T07:00:10Z",
@@ -3937,88 +3996,6 @@
       ]
     },
     {
-      "username": "Kushalv06",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/216526196?v=4",
-      "role": "Contributor",
-      "total_points": 10,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 2,
-          "points": 4
-        },
-        "Issue opened": {
-          "count": 2,
-          "points": 2
-        },
-        "Issue labeled": {
-          "count": 2,
-          "points": 4
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-25",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-22",
-          "count": 2,
-          "points": 3
-        },
-        {
-          "date": "2026-11-11",
-          "count": 3,
-          "points": 5
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-25T10:02:19Z",
-          "title": "fix - prevent crash when viewing group with member/mentor avatars (#8220)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8295",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-22T16:35:06Z",
-          "title": "🐞 Bug - Viewing group crashes when a member/mentor has profile picture in local development",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-22T16:35:07Z",
-          "title": "Labeled issue #8220 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-11T10:23:13Z",
-          "title": "fix - preserve aspect ratio on user profile pictures (#8164)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8165",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-11T09:22:55Z",
-          "title": "🐞 Bug - Profile pictures without a 1 - 1 aspect ratio appear squashed on Edit Profile, Groups, and Comments",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8164",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-11T09:22:57Z",
-          "title": "Labeled issue #8164 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8164",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "KrishangeeTayal",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/244515928?v=4",
@@ -4365,97 +4342,52 @@
       ]
     },
     {
-      "username": "hanshu922",
+      "username": "s1dhu98",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/281227202?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
       "role": "Contributor",
-      "total_points": 6,
+      "total_points": 5,
       "activity_breakdown": {
         "PR opened": {
-          "count": 3,
-          "points": 6
+          "count": 1,
+          "points": 2
+        },
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 2
         }
       },
       "daily_activity": [
         {
-          "date": "2026-11-12",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-10",
-          "count": 2,
-          "points": 4
+          "date": "2026-12-10",
+          "count": 3,
+          "points": 5
         }
       ],
       "activities": [
         {
           "type": "PR opened",
-          "occured_at": "2026-11-12T08:12:15Z",
-          "title": "feat - make search sorting options keyboard accessible(#8167)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8168",
+          "occured_at": "2026-12-10T19:38:34Z",
+          "title": "fix - correct Adder and ALU carry-out at 32-bit width (#1647)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1648",
           "points": 2
         },
         {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T17:23:11Z",
-          "title": "fix - prevent duplicate push subscriptions and prune expired endpoints (#8016)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8151",
-          "points": 2
+          "type": "Issue opened",
+          "occured_at": "2026-12-10T19:24:16Z",
+          "title": "Bug - Adder and ALU report wrong carry-out at 32-bit width",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1647",
+          "points": 1
         },
         {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T12:37:53Z",
-          "title": "fix(testbench) - add validateBinding to avoid TypeError on missing lab… (#8014)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8149",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Anurag-S1ngh",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/169547609?v=4",
-      "role": "Contributor",
-      "total_points": 6,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 3,
-          "points": 6
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-11",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-10",
-          "count": 2,
-          "points": 4
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-11T09:08:22Z",
-          "title": "feat - notify assignment collaborators on add (#7230)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8163",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T22:20:16Z",
-          "title": "fix - snapshot reopened assignments when they close (#8037)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8158",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T22:07:04Z",
-          "title": "fix - handle relative launch_presentation_return_url (#7169)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8155",
+          "type": "Issue labeled",
+          "occured_at": "2026-12-10T19:24:18Z",
+          "title": "Labeled issue #1647 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1647",
           "points": 2
         }
       ]
@@ -4508,6 +4440,62 @@
       ]
     },
     {
+      "username": "Kushalv06",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/216526196?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        },
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-25",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-11-22",
+          "count": 2,
+          "points": 3
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-25T10:02:19Z",
+          "title": "fix - prevent crash when viewing group with member/mentor avatars (#8220)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8295",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-22T16:35:06Z",
+          "title": "🐞 Bug - Viewing group crashes when a member/mentor has profile picture in local development",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-22T16:35:07Z",
+          "title": "Labeled issue #8220 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "SkIzazAhmed",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/233928135?v=4",
@@ -4550,6 +4538,53 @@
           "occured_at": "2026-11-18T17:14:18Z",
           "title": "Labeled issue #8194 - pending triage",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8194",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "riyarathi2211",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/196675857?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-10",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-10T14:17:04Z",
+          "title": "🐞 Bug - Title Issue in the visibility of Timing Diagram toolbar controls on small screens.",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1646",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-10T14:17:05Z",
+          "title": "Labeled issue #1646 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1646",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-10T14:17:06Z",
+          "title": "Labeled issue #1646 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1646",
           "points": 2
         }
       ]
@@ -5036,6 +5071,35 @@
       ]
     },
     {
+      "username": "hanshu922",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/281227202?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-12",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-12T08:12:15Z",
+          "title": "feat - make search sorting options keyboard accessible(#8167)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8168",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "VishalSirimalla",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/221854121?v=4",
@@ -5089,6 +5153,35 @@
           "occured_at": "2026-11-12T15:44:06Z",
           "title": "fix - handle invalid clipboard data during paste (#1486)",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1532",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "AryamanKumarBhaskar",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/325191865?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-11T10:15:32Z",
+          "title": "chore - complete Rails 8.1 adoption (#7896)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8474",
           "points": 2
         }
       ]
@@ -5437,35 +5530,6 @@
           "occured_at": "2026-11-14T09:32:39Z",
           "title": "fix - prevent signed_id error for unpersisted profile picture (#8174)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8177",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Harsh-DevOps117",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/217444297?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-10",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-10T23:35:07Z",
-          "title": "Allow deployment-specific Sidekiq Redis network timeouts",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8160",
           "points": 2
         }
       ]

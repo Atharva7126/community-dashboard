@@ -1,8 +1,8 @@
 {
   "period": "week",
-  "updatedAt": 1796992328812,
-  "startDate": "2026-12-04",
-  "endDate": "2026-12-11",
+  "updatedAt": 1797079325100,
+  "startDate": "2026-12-05",
+  "endDate": "2026-12-12",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -11,7 +11,7 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 35,
+      "total_points": 38,
       "activity_breakdown": {
         "PR opened": {
           "count": 5,
@@ -22,24 +22,24 @@
           "points": 10
         },
         "Issue opened": {
-          "count": 5,
-          "points": 5
+          "count": 6,
+          "points": 6
         },
         "Issue labeled": {
-          "count": 5,
-          "points": 10
+          "count": 6,
+          "points": 12
         }
       },
       "daily_activity": [
         {
+          "date": "2026-12-11",
+          "count": 5,
+          "points": 15
+        },
+        {
           "date": "2026-12-10",
           "count": 3,
           "points": 5
-        },
-        {
-          "date": "2026-12-11",
-          "count": 2,
-          "points": 10
         },
         {
           "date": "2026-12-09",
@@ -63,16 +63,16 @@
         },
         {
           "date": "2026-12-05",
-          "count": 3,
-          "points": 5
+          "count": 2,
+          "points": 3
         }
       ],
       "activities": [
         {
           "type": "PR opened",
-          "occured_at": "2026-12-10T07:58:14Z",
-          "title": "fix - keep Clock Enabled toggle in sync with the clock state (#1644)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1645",
+          "occured_at": "2026-12-11T12:46:42Z",
+          "title": "fix - limit the bit width shortcut to 1-32 and stop elements getting stuck at 0 (#1649)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1650",
           "points": 2
         },
         {
@@ -88,6 +88,27 @@
           "title": "fix - cap decoder and plexer widths at 10",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1639",
           "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-11T12:40:35Z",
+          "title": "🐞 Bug - Bit width shortcut (Q / F2) accepts 0, negative and >32 values, and a 0-bit element can't be changed back",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1649",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-11T12:40:37Z",
+          "title": "Labeled issue #1649 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1649",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-10T07:58:14Z",
+          "title": "fix - keep Clock Enabled toggle in sync with the clock state (#1644)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1645",
+          "points": 2
         },
         {
           "type": "Issue opened",
@@ -167,13 +188,6 @@
           "points": 2
         },
         {
-          "type": "PR opened",
-          "occured_at": "2026-12-05T09:47:44Z",
-          "title": "fix(v1) - stop InputGroups change event loop",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1626",
-          "points": 2
-        },
-        {
           "type": "Issue opened",
           "occured_at": "2026-12-05T15:18:37Z",
           "title": "🐞 Bug - 32-bit XOR gate outputs a negative number and breaks the Output",
@@ -186,6 +200,110 @@
           "title": "Labeled issue #1628 - 🐞 bug",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1628",
           "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Harkeerat24",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/225462441?v=4",
+      "role": "Contributor",
+      "total_points": 21,
+      "activity_breakdown": {
+        "Review submitted": {
+          "count": 4,
+          "points": 16
+        },
+        "Issue closed": {
+          "count": 5,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 4,
+          "points": 13
+        },
+        {
+          "date": "2026-12-12",
+          "count": 1,
+          "points": 1
+        },
+        {
+          "date": "2026-12-09",
+          "count": 3,
+          "points": 6
+        },
+        {
+          "date": "2026-12-10",
+          "count": 1,
+          "points": 1
+        }
+      ],
+      "activities": [
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-11T20:47:13Z",
+          "title": "Review on PR #1604",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1604",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-11T20:47:07Z",
+          "title": "Review on PR #1612",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
+          "points": 4
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-11T20:37:41Z",
+          "title": "Review on PR #1298",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1298",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-11T20:48:33Z",
+          "title": "Closed issue #1611 - 🐞 Bug - Switching themes leaves stale CSS custom properties on documentElement",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-12T08:48:47Z",
+          "title": "Closed issue #1603 - 🐞 Bug - getThemeCardSvg() references non-existent --bg-tab instead of --bg-tabs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1603",
+          "points": 1
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-09T17:07:49Z",
+          "title": "Review on PR #1597",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1597",
+          "points": 4
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-09T12:06:19Z",
+          "title": "Closed issue #1505 - 🐞 Bug - Clearing the project name leaves it empty instead of defaulting to \"Untitled\"",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-10T05:20:38Z",
+          "title": "Closed issue #1266 - 🐞 Bug - Locale dropdown menu in UserMenu has unstyled white background breaking dark theme in v1",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1266",
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-09T16:35:02Z",
+          "title": "Closed issue #1499 - 🐞 Bug - Circuit name resets to \"Untitled\" on every keystroke, so the field cannot be cleared",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
+          "points": 1
         }
       ]
     },
@@ -344,85 +462,85 @@
       ]
     },
     {
-      "username": "AryaMourya",
+      "username": "yashveer-1",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 12,
+      "total_points": 15,
       "activity_breakdown": {
-        "PR opened": {
+        "PR merged": {
           "count": 2,
-          "points": 4
+          "points": 10
         },
-        "Issue opened": {
-          "count": 2,
+        "PR opened": {
+          "count": 1,
           "points": 2
         },
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
         "Issue labeled": {
-          "count": 3,
-          "points": 6
+          "count": 1,
+          "points": 2
         }
       },
       "daily_activity": [
         {
-          "date": "2026-12-05",
-          "count": 3,
+          "date": "2026-12-11",
+          "count": 1,
           "points": 5
         },
         {
-          "date": "2026-12-04",
-          "count": 4,
-          "points": 7
+          "date": "2026-12-12",
+          "count": 1,
+          "points": 5
+        },
+        {
+          "date": "2026-12-09",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 2,
+          "points": 3
         }
       ],
       "activities": [
         {
+          "type": "PR merged",
+          "occured_at": "2026-12-11T20:48:32Z",
+          "title": "fix(themer) - clear stale CSS variables on theme switch",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
+          "points": 5
+        },
+        {
+          "type": "PR merged",
+          "occured_at": "2026-12-12T08:48:46Z",
+          "title": "fix(themer) - use --bg-tabs instead of --bg-tab in theme preview SVG",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1604",
+          "points": 5
+        },
+        {
           "type": "PR opened",
-          "occured_at": "2026-12-05T20:03:15Z",
-          "title": "feat - add Back button to custom theme dialog",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1631",
+          "occured_at": "2026-12-09T12:30:55Z",
+          "title": "perf(v1) - cap undo history in scheduleBackup",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1643",
           "points": 2
         },
         {
           "type": "Issue opened",
-          "occured_at": "2026-12-05T19:41:28Z",
-          "title": "Feature - Custom Theme dialog has no Back button to return to the Select Theme list",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
+          "occured_at": "2026-12-08T06:49:43Z",
+          "title": "🐞Bug - v1 Unbounded undo backup history in scheduleBackup causes memory growth on large circuits",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1640",
           "points": 1
         },
         {
           "type": "Issue labeled",
-          "occured_at": "2026-12-05T19:41:30Z",
-          "title": "Labeled issue #1630 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-04T15:57:59Z",
-          "title": "fix - correct Test Bench tutorial tooltip position",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1625",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-04T15:11:52Z",
-          "title": "🐞 Bug - Fix final Test Bench tooltip positioning in simulator tutorial",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-04T15:11:53Z",
-          "title": "Labeled issue #1624 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-04T15:11:54Z",
-          "title": "Labeled issue #1624 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
+          "occured_at": "2026-12-08T06:49:45Z",
+          "title": "Labeled issue #1640 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1640",
           "points": 2
         }
       ]
@@ -432,22 +550,31 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/343520170?v=4",
       "role": "Contributor",
-      "total_points": 9,
+      "total_points": 14,
       "activity_breakdown": {
-        "Review submitted": {
+        "PR opened": {
           "count": 1,
-          "points": 4
+          "points": 2
         },
         "Issue opened": {
-          "count": 1,
-          "points": 1
+          "count": 2,
+          "points": 2
         },
         "Issue labeled": {
-          "count": 2,
+          "count": 3,
+          "points": 6
+        },
+        "Review submitted": {
+          "count": 1,
           "points": 4
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 3,
+          "points": 5
+        },
         {
           "date": "2026-12-09",
           "count": 1,
@@ -460,6 +587,27 @@
         }
       ],
       "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-11T13:24:51Z",
+          "title": "fix(simulator) - handle wires in cut and standalone wire copy (#1629)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1651",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-11T14:51:03Z",
+          "title": "🐞 Bug - verilogShiftRight uses arithmetic >> instead of logical >>> and wraps shift counts >= 32",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1652",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-11T14:51:05Z",
+          "title": "Labeled issue #1652 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1652",
+          "points": 2
+        },
         {
           "type": "Review submitted",
           "occured_at": "2026-12-09T15:17:25Z",
@@ -491,61 +639,54 @@
       ]
     },
     {
-      "username": "Harkeerat24",
+      "username": "naman79820",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/225462441?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
       "role": "Contributor",
-      "total_points": 7,
+      "total_points": 9,
       "activity_breakdown": {
         "Review submitted": {
-          "count": 1,
-          "points": 4
+          "count": 2,
+          "points": 8
         },
         "Issue closed": {
-          "count": 3,
-          "points": 3
+          "count": 1,
+          "points": 1
         }
       },
       "daily_activity": [
         {
-          "date": "2026-12-09",
-          "count": 3,
-          "points": 6
+          "date": "2026-12-11",
+          "count": 2,
+          "points": 5
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-09",
           "count": 1,
-          "points": 1
+          "points": 4
         }
       ],
       "activities": [
         {
           "type": "Review submitted",
-          "occured_at": "2026-12-09T17:07:49Z",
-          "title": "Review on PR #1597",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1597",
+          "occured_at": "2026-12-11T23:14:42Z",
+          "title": "Review on PR #8474",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8474",
           "points": 4
         },
         {
           "type": "Issue closed",
-          "occured_at": "2026-12-09T12:06:19Z",
-          "title": "Closed issue #1505 - 🐞 Bug - Clearing the project name leaves it empty instead of defaulting to \"Untitled\"",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1505",
+          "occured_at": "2026-12-11T21:09:56Z",
+          "title": "Closed issue #6461 - WSL documentation shows incorrect Redis setup commands",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6461",
           "points": 1
         },
         {
-          "type": "Issue closed",
-          "occured_at": "2026-12-10T05:20:38Z",
-          "title": "Closed issue #1266 - 🐞 Bug - Locale dropdown menu in UserMenu has unstyled white background breaking dark theme in v1",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1266",
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-12-09T16:35:02Z",
-          "title": "Closed issue #1499 - 🐞 Bug - Circuit name resets to \"Untitled\" on every keystroke, so the field cannot be cleared",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1499",
-          "points": 1
+          "type": "Review submitted",
+          "occured_at": "2026-12-09T12:28:43Z",
+          "title": "Review on PR #8404",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8404",
+          "points": 4
         }
       ]
     },
@@ -633,62 +774,6 @@
           "occured_at": "2026-12-09T17:45:26Z",
           "title": "fix(rack-attack) - handle non-JSON bodies in json_params (#8451) 🤖🤖🤖",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8454",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "yashveer-1",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-      "role": "Contributor",
-      "total_points": 5,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        },
-        "Issue opened": {
-          "count": 1,
-          "points": 1
-        },
-        "Issue labeled": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-09",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-12-08",
-          "count": 2,
-          "points": 3
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-09T12:30:55Z",
-          "title": "perf(v1) - cap undo history in scheduleBackup",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1643",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-08T06:49:43Z",
-          "title": "🐞Bug - v1 Unbounded undo backup history in scheduleBackup causes memory growth on large circuits",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1640",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-08T06:49:45Z",
-          "title": "Labeled issue #1640 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1640",
           "points": 2
         }
       ]
@@ -821,6 +906,57 @@
       ]
     },
     {
+      "username": "AryaMourya",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        },
+        "Issue opened": {
+          "count": 1,
+          "points": 1
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-05",
+          "count": 3,
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-05T20:03:15Z",
+          "title": "feat - add Back button to custom theme dialog",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1631",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-05T19:41:28Z",
+          "title": "Feature - Custom Theme dialog has no Back button to return to the Select Theme list",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-05T19:41:30Z",
+          "title": "Labeled issue #1630 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "riyarathi2211",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/196675857?v=4",
@@ -915,35 +1051,6 @@
       ]
     },
     {
-      "username": "naman79820",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
-      "role": "Contributor",
-      "total_points": 4,
-      "activity_breakdown": {
-        "Review submitted": {
-          "count": 1,
-          "points": 4
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-09",
-          "count": 1,
-          "points": 4
-        }
-      ],
-      "activities": [
-        {
-          "type": "Review submitted",
-          "occured_at": "2026-12-09T12:28:43Z",
-          "title": "Review on PR #8404",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8404",
-          "points": 4
-        }
-      ]
-    },
-    {
       "username": "masrulmallick014-cpu",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/284854639?v=4",
@@ -979,6 +1086,64 @@
           "occured_at": "2026-12-08T13:27:05Z",
           "title": "Labeled issue #1641 - 🐞 bug",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1641",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "TanmayySinghh",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/324862617?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-12",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-12T11:23:38Z",
+          "title": "feat - add language switcher to lookbook (#5852)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8478",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Robotcell",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/105160953?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-11",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-11T22:12:36Z",
+          "title": "fix(v1) - type DOM and ref access in CustomShortcut",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1653",
           "points": 2
         }
       ]
@@ -1124,35 +1289,6 @@
           "occured_at": "2026-12-06T23:51:14Z",
           "title": "fix - correct simulator Node property types (#1419)",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1637",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "Abhishek-IITP",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/165031056?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-04",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-04T17:41:16Z",
-          "title": "fix(ui) - refine dashboard links and interaction cues",
-          "link": "https://github.com/CircuitVerse/community-dashboard/pull/283",
           "points": 2
         }
       ]

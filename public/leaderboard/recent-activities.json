@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797079325113,
+  "updatedAt": 1797157887812,
   "groups": [
     [
       "2026-12-11",
@@ -25,7 +25,7 @@
           "name": null,
           "title": "Review on PR #1639",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1639",
-          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
           "points": 4
         },
         {
@@ -33,7 +33,7 @@
           "name": null,
           "title": "Review on PR #1627",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1627",
-          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
           "points": 4
         },
         {
@@ -41,7 +41,7 @@
           "name": null,
           "title": "Review on PR #1645",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1645",
-          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
           "points": 4
         },
         {
@@ -49,7 +49,7 @@
           "name": null,
           "title": "Closed issue #1634 - 🐞 Bug - Decoder with BitWidth 31 or 32 gets the wrong number of outputs and crashes",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1634",
-          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
           "points": 1
         },
         {
@@ -57,7 +57,7 @@
           "name": null,
           "title": "Closed issue #1644 - 🐞 Bug - Clock Enabled toggle shows ON after the Properties panel re-renders, even when the clock is off",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1644",
-          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
           "points": 1
         },
         {
@@ -65,7 +65,7 @@
           "name": null,
           "title": "Closed issue #1623 - 🐞 Bug - Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view and desktop",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
-          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?u=6426025e5ffabefa05db4baf8b0fd3d71d7bb4e2&v=4",
+          "avatar_url": "https://avatars.githubusercontent.com/u/143987856?v=4",
           "points": 1
         },
         {
@@ -1153,6 +1153,115 @@
       ]
     ],
     [
+      "2026-12-13",
+      [
+        {
+          "username": "Harkeerat24",
+          "name": null,
+          "title": "Review on PR #1655",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1655",
+          "avatar_url": "https://avatars.githubusercontent.com/u/225462441?v=4",
+          "points": 4
+        },
+        {
+          "username": "Harkeerat24",
+          "name": null,
+          "title": "Review on PR #1648",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1648",
+          "avatar_url": "https://avatars.githubusercontent.com/u/225462441?v=4",
+          "points": 4
+        },
+        {
+          "username": "Harkeerat24",
+          "name": null,
+          "title": "Closed issue #1647 - Bug - Adder and ALU report wrong carry-out at 32-bit width",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1647",
+          "avatar_url": "https://avatars.githubusercontent.com/u/225462441?v=4",
+          "points": 1
+        },
+        {
+          "username": "Harkeerat24",
+          "name": null,
+          "title": "Closed issue #1654 - 🐞 Bug - Counter counts an extra step on every edit while its clock (from a flip-flop or gate) is high",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1654",
+          "avatar_url": "https://avatars.githubusercontent.com/u/225462441?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix(simulator) - ignore undefined clock in Counter edge detection (#1654)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1655",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 5
+        },
+        {
+          "username": "JituRewar",
+          "name": null,
+          "title": "🐞 Bug - Ctrl and Shift remain stuck after switching to another app",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1662",
+          "avatar_url": "https://avatars.githubusercontent.com/u/229604335?v=4",
+          "points": 1
+        },
+        {
+          "username": "JituRewar",
+          "name": null,
+          "title": "Labeled issue #1662 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1662",
+          "avatar_url": "https://avatars.githubusercontent.com/u/229604335?v=4",
+          "points": 2
+        },
+        {
+          "username": "s1dhu98",
+          "name": null,
+          "title": "fix - correct Adder and ALU carry-out at 32-bit width (#1647)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1648",
+          "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
+          "points": 5
+        },
+        {
+          "username": "gopalrajlohiya11-ui",
+          "name": null,
+          "title": "fix(v1) - update InsertSubcircuit empty state when reopening (#1660)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1661",
+          "avatar_url": "https://avatars.githubusercontent.com/u/251212121?v=4",
+          "points": 2
+        },
+        {
+          "username": "gopalrajlohiya11-ui",
+          "name": null,
+          "title": "Bug - Insert Subcircuit dialog in v1 shows empty list and wrong button after closing and removing other circuits",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1660",
+          "avatar_url": "https://avatars.githubusercontent.com/u/251212121?v=4",
+          "points": 1
+        },
+        {
+          "username": "gopalrajlohiya11-ui",
+          "name": null,
+          "title": "Labeled issue #1660 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1660",
+          "avatar_url": "https://avatars.githubusercontent.com/u/251212121?v=4",
+          "points": 2
+        },
+        {
+          "username": "gopalrajlohiya11-ui",
+          "name": null,
+          "title": "Labeled issue #1660 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1660",
+          "avatar_url": "https://avatars.githubusercontent.com/u/251212121?v=4",
+          "points": 2
+        },
+        {
+          "username": "salik-coder",
+          "name": null,
+          "title": "refactor - extract pagination into Paginator - - PaginatorComponent",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8481",
+          "avatar_url": "https://avatars.githubusercontent.com/u/195448904?v=4",
+          "points": 2
+        }
+      ]
+    ],
+    [
       "2026-12-12",
       [
         {
@@ -1164,12 +1273,100 @@
           "points": 1
         },
         {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix(simulator) - ignore undefined clock in Counter edge detection (#1654)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1655",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "🐞 Bug - Counter counts an extra step on every edit while its clock (from a flip-flop or gate) is high",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1654",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #1654 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1654",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
           "username": "yashveer-1",
           "name": null,
           "title": "fix(themer) - use --bg-tabs instead of --bg-tab in theme preview SVG",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1604",
           "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
           "points": 5
+        },
+        {
+          "username": "s1dhu98",
+          "name": null,
+          "title": "fix(testbench) - reset sequential circuit before each Run All group (#1658)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1659",
+          "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
+          "points": 2
+        },
+        {
+          "username": "s1dhu98",
+          "name": null,
+          "title": "fix - cap project slug length so long names can be saved (#8459)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8479",
+          "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
+          "points": 2
+        },
+        {
+          "username": "s1dhu98",
+          "name": null,
+          "title": "Bug - Testbench \"Run All\" does not reset a sequential circuit before the first group, so leftover state fails correct tests",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1658",
+          "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
+          "points": 1
+        },
+        {
+          "username": "s1dhu98",
+          "name": null,
+          "title": "Labeled issue #1658 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1658",
+          "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
+          "points": 2
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "🐞 Bug - Releasing mouse button outside canvas leaves canvas stuck in dragging mode",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1657",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 1
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "🐞 Bug - Unmatched opening parenthesis ( in Boolean function crashes Combinational Analysis silently",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1656",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 1
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "Labeled issue #1657 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1657",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 2
+        },
+        {
+          "username": "Goblin-24",
+          "name": null,
+          "title": "Labeled issue #1656 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1656",
+          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
+          "points": 2
         },
         {
           "username": "TanmayySinghh",
@@ -1640,27 +1837,6 @@
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8435",
           "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
           "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-11-29",
-      [
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Skip development seeds in production (#8341)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "Audiki",
-          "name": null,
-          "title": "Review on PR #8350",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
-          "avatar_url": "https://avatars.githubusercontent.com/u/202402238?v=4",
-          "points": 4
         }
       ]
     ],

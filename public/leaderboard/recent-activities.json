@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797355096213,
+  "updatedAt": 1797416814162,
   "groups": [
     [
       "2026-12-11",
@@ -567,6 +567,14 @@
           "points": 2
         },
         {
+          "username": "SAMEERARIF43",
+          "name": null,
+          "title": "docs - document raw HTML shortcode",
+          "link": "https://github.com/CircuitVerse/Blog/pull/281",
+          "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
+          "points": 2
+        },
+        {
           "username": "AryamanKumarBhaskar",
           "name": null,
           "title": "chore - harden production security and observability (#7898)",
@@ -612,14 +620,6 @@
           "title": "Update README.md",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8496",
           "avatar_url": "https://avatars.githubusercontent.com/u/142257075?v=4",
-          "points": 2
-        },
-        {
-          "username": "SAMEERARIF43",
-          "name": null,
-          "title": "docs - document raw HTML shortcode",
-          "link": "https://github.com/CircuitVerse/Blog/pull/281",
-          "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
           "points": 2
         },
         {
@@ -1048,6 +1048,107 @@
       ]
     ],
     [
+      "2026-12-15",
+      [
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "fix - destroy featured circuit when its project is deleted (#8502)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8505",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "🐞 Bug - Deleting a featured project returns a 500 (InvalidForeignKey on featured_circuits)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8502",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 1
+        },
+        {
+          "username": "aryan7071",
+          "name": null,
+          "title": "Labeled issue #8502 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8502",
+          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
+          "points": 2
+        },
+        {
+          "username": "Saniya-r-Shaikh",
+          "name": null,
+          "title": "fix(testbench) - prevent adding a test with zero inputs or outputs",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1682",
+          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
+          "points": 2
+        },
+        {
+          "username": "YashKumar-404",
+          "name": null,
+          "title": "fix - restore bitwise operations on three-valued vectors",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8506",
+          "avatar_url": "https://avatars.githubusercontent.com/u/192852439?v=4",
+          "points": 2
+        },
+        {
+          "username": "d4-dhiraj",
+          "name": null,
+          "title": "🐞 Bug - editing numeric properties like Bit Width in properties panel breaks typing or shows alerts",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+          "points": 1
+        },
+        {
+          "username": "d4-dhiraj",
+          "name": null,
+          "title": "Labeled issue #1684 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+          "points": 2
+        },
+        {
+          "username": "d4-dhiraj",
+          "name": null,
+          "title": "Labeled issue #1684 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+          "points": 2
+        },
+        {
+          "username": "riyarathi2211",
+          "name": null,
+          "title": "Code Quality- Duplicate Method Declaration",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1683",
+          "avatar_url": "https://avatars.githubusercontent.com/u/196675857?v=4",
+          "points": 1
+        },
+        {
+          "username": "SAMEERARIF43",
+          "name": null,
+          "title": "fix - handle missing notification resources (#8501)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8503",
+          "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
+          "points": 2
+        },
+        {
+          "username": "sayalilachake11-blip",
+          "name": null,
+          "title": "fix-Keycloak documentation",
+          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/549",
+          "avatar_url": "https://avatars.githubusercontent.com/u/296842199?v=4",
+          "points": 2
+        },
+        {
+          "username": "iyogisharma001",
+          "name": null,
+          "title": "refactor - migrate Trumbowyg to ViewComponent (#5785)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8497",
+          "avatar_url": "https://avatars.githubusercontent.com/u/210994909?v=4",
+          "points": 2
+        }
+      ]
+    ],
+    [
       "2026-12-08",
       [
         {
@@ -1412,120 +1513,6 @@
           "title": "security(ssl) - enforce force_ssl with safe initial HSTS and /up exclusion",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8435",
           "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
-          "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-12-02",
-      [
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "perf(v1) - avoid rebinding PropertiesPanel jQuery listeners on every animation frame",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 1
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "Labeled issue #1615 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "Somilg11",
-          "name": null,
-          "title": "fix - preserve unsigned ALU logical outputs (#1620)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1621",
-          "avatar_url": "https://avatars.githubusercontent.com/u/142201449?v=4",
-          "points": 2
-        },
-        {
-          "username": "Somilg11",
-          "name": null,
-          "title": "🐞 Bug - 32-bit ALU AND/OR produces negative values and breaks Output rendering",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1620",
-          "avatar_url": "https://avatars.githubusercontent.com/u/142201449?v=4",
-          "points": 1
-        },
-        {
-          "username": "Somilg11",
-          "name": null,
-          "title": "Labeled issue #1620 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1620",
-          "avatar_url": "https://avatars.githubusercontent.com/u/142201449?v=4",
-          "points": 2
-        },
-        {
-          "username": "rehanxt5",
-          "name": null,
-          "title": "fix - guard switchCircuit and changeCircuitName against unknown circuit ids",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1618",
-          "avatar_url": "https://avatars.githubusercontent.com/u/229279729?v=4",
-          "points": 2
-        },
-        {
-          "username": "rehanxt5",
-          "name": null,
-          "title": "🐞 Bug - switchCircuit() and changeCircuitName() throw TypeError on an unknown circuit id",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1617",
-          "avatar_url": "https://avatars.githubusercontent.com/u/229279729?v=4",
-          "points": 1
-        },
-        {
-          "username": "lovevarshney2007",
-          "name": null,
-          "title": "fix(simulator) - fix nullish coalescing precedence in DeleteCircuit.vue",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1619",
-          "avatar_url": "https://avatars.githubusercontent.com/u/232798887?v=4",
-          "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-12-15",
-      [
-        {
-          "username": "Saniya-r-Shaikh",
-          "name": null,
-          "title": "fix(testbench) - prevent adding a test with zero inputs or outputs",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1682",
-          "avatar_url": "https://avatars.githubusercontent.com/u/194808393?v=4",
-          "points": 2
-        },
-        {
-          "username": "riyarathi2211",
-          "name": null,
-          "title": "Code Quality- Duplicate Method Declaration",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1683",
-          "avatar_url": "https://avatars.githubusercontent.com/u/196675857?v=4",
-          "points": 1
-        },
-        {
-          "username": "sayalilachake11-blip",
-          "name": null,
-          "title": "fix-Keycloak documentation",
-          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/549",
-          "avatar_url": "https://avatars.githubusercontent.com/u/296842199?v=4",
-          "points": 2
-        },
-        {
-          "username": "iyogisharma001",
-          "name": null,
-          "title": "refactor - migrate Trumbowyg to ViewComponent (#5785)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8497",
-          "avatar_url": "https://avatars.githubusercontent.com/u/210994909?v=4",
           "points": 2
         }
       ]

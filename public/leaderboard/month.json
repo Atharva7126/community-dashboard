@@ -1,8 +1,8 @@
 {
   "period": "month",
-  "updatedAt": 1797355096208,
-  "startDate": "2026-11-15",
-  "endDate": "2026-12-15",
+  "updatedAt": 1797416814156,
+  "startDate": "2026-11-16",
+  "endDate": "2026-12-16",
   "hiddenRoles": [],
   "topByActivity": {},
   "entries": [
@@ -1160,19 +1160,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 102,
+      "total_points": 107,
       "activity_breakdown": {
         "PR opened": {
-          "count": 12,
-          "points": 24
+          "count": 13,
+          "points": 26
         },
         "Issue opened": {
-          "count": 13,
-          "points": 13
+          "count": 14,
+          "points": 14
         },
         "Issue labeled": {
-          "count": 15,
-          "points": 30
+          "count": 16,
+          "points": 32
         },
         "PR merged": {
           "count": 7,
@@ -1180,6 +1180,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 3,
+          "points": 5
+        },
         {
           "date": "2026-12-14",
           "count": 3,
@@ -1277,6 +1282,27 @@
         }
       ],
       "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T20:12:56Z",
+          "title": "fix - destroy featured circuit when its project is deleted (#8502)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8505",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-15T18:13:31Z",
+          "title": "🐞 Bug - Deleting a featured project returns a 500 (InvalidForeignKey on featured_circuits)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8502",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T18:13:33Z",
+          "title": "Labeled issue #8502 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8502",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-14T18:14:43Z",
@@ -3637,146 +3663,6 @@
       ]
     },
     {
-      "username": "UwaisBaig",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
-      "role": "Contributor",
-      "total_points": 28,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 14,
-          "points": 28
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-14",
-          "count": 3,
-          "points": 6
-        },
-        {
-          "date": "2026-12-13",
-          "count": 3,
-          "points": 6
-        },
-        {
-          "date": "2026-12-09",
-          "count": 3,
-          "points": 6
-        },
-        {
-          "date": "2026-11-16",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-11-15",
-          "count": 4,
-          "points": 8
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T17:27:49Z",
-          "title": "fix(ci) - use repo_token input for actions/first-interaction@v3 (#7029) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8493",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T17:27:46Z",
-          "title": "fix(performance) - eager load users in Assignment notification callbacks (#7181) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8492",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T17:27:42Z",
-          "title": "fix(jobs) - isolate per-project submission errors in AssignmentDeadlineSubmissionJob (#7185) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8491",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-13T15:27:46Z",
-          "title": "fix(security) - prevent CSV formula injection in Grade.to_csv (#8011) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8484",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-13T15:27:42Z",
-          "title": "fix(security) - enforce grades_finalized in GradePolicy#mentor? (#7182) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8483",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-13T15:27:40Z",
-          "title": "fix(api) - remove duplicate update! call in AssignmentsController#update (#7179) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8482",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-09T17:45:33Z",
-          "title": "fix(docker) - copy fonts once and watch JS and CSS builds separately (#8198) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8456",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-09T17:45:30Z",
-          "title": "fix(organizations) - clear external links when all link rows are removed (#8195) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8455",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-09T17:45:26Z",
-          "title": "fix(rack-attack) - handle non-JSON bodies in json_params (#8451) 🤖🤖🤖",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8454",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-16T19:31:06Z",
-          "title": "fix(simulator) - move projectSavedSet to after confirmed save and fix jQuery error callback (#8187)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8190",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-15T17:51:07Z",
-          "title": "style(users) - preserve aspect ratio with object-fit cover on profile pictures (#8164)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8185",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-15T17:43:39Z",
-          "title": "i18n(hi) - add missing Hindi translations for homepage and navbar (#8181)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8184",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-15T17:40:55Z",
-          "title": "fix(simulator) - respond with 406 on unsupported formats instead of missing template 500 (#8118)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8183",
-          "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-15T17:38:22Z",
-          "title": "fix(users) - avoid calling signed_id on unpersisted profile picture blobs (#8174)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8182",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "s1dhu98",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/239673730?v=4",
@@ -3924,6 +3810,144 @@
       ]
     },
     {
+      "username": "d4-dhiraj",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+      "role": "Contributor",
+      "total_points": 23,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 5,
+          "points": 5
+        },
+        "Issue labeled": {
+          "count": 7,
+          "points": 14
+        },
+        "PR opened": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 3,
+          "points": 5
+        },
+        {
+          "date": "2026-12-14",
+          "count": 7,
+          "points": 12
+        },
+        {
+          "date": "2026-12-13",
+          "count": 4,
+          "points": 6
+        }
+      ],
+      "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-15T19:54:34Z",
+          "title": "🐞 Bug - editing numeric properties like Bit Width in properties panel breaks typing or shows alerts",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:35Z",
+          "title": "Labeled issue #1684 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:36Z",
+          "title": "Labeled issue #1684 - pending triage",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T20:17:15Z",
+          "title": "fix(properties-panel) - show subcircuit properties in Edit Layout (#1665)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1679",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T07:35:29Z",
+          "title": "feat - add hover effect to quick toolbar buttons (#1664)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1669",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-14T05:05:22Z",
+          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1667",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-14T04:55:22Z",
+          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-13T11:34:35Z",
+          "title": "🐞 Bug - Subcircuit properties panel missing in Edit Layout and broken after Cancel (v0 and v1)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1665",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-13T10:47:34Z",
+          "title": "Feature - Add hover effect to quick toolbar buttons",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1664",
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-14T05:05:23Z",
+          "title": "Labeled issue #1667 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1667",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-14T04:55:23Z",
+          "title": "Labeled issue #8485 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-14T04:55:24Z",
+          "title": "Labeled issue #8485 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-13T10:47:35Z",
+          "title": "Labeled issue #1664 - 🌟 feature",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1664",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-13T11:34:36Z",
+          "title": "Labeled issue #1665 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1665",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "naman79820",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
@@ -4007,113 +4031,108 @@
       ]
     },
     {
-      "username": "d4-dhiraj",
+      "username": "UwaisBaig",
       "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
       "role": "Contributor",
-      "total_points": 18,
+      "total_points": 20,
       "activity_breakdown": {
         "PR opened": {
-          "count": 2,
-          "points": 4
-        },
-        "Issue opened": {
-          "count": 4,
-          "points": 4
-        },
-        "Issue labeled": {
-          "count": 5,
-          "points": 10
+          "count": 10,
+          "points": 20
         }
       },
       "daily_activity": [
         {
           "date": "2026-12-14",
-          "count": 7,
-          "points": 12
+          "count": 3,
+          "points": 6
         },
         {
           "date": "2026-12-13",
-          "count": 4,
+          "count": 3,
           "points": 6
+        },
+        {
+          "date": "2026-12-09",
+          "count": 3,
+          "points": 6
+        },
+        {
+          "date": "2026-11-16",
+          "count": 1,
+          "points": 2
         }
       ],
       "activities": [
         {
           "type": "PR opened",
-          "occured_at": "2026-12-14T20:17:15Z",
-          "title": "fix(properties-panel) - show subcircuit properties in Edit Layout (#1665)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1679",
+          "occured_at": "2026-12-14T17:27:49Z",
+          "title": "fix(ci) - use repo_token input for actions/first-interaction@v3 (#7029) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8493",
           "points": 2
         },
         {
           "type": "PR opened",
-          "occured_at": "2026-12-14T07:35:29Z",
-          "title": "feat - add hover effect to quick toolbar buttons (#1664)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1669",
+          "occured_at": "2026-12-14T17:27:46Z",
+          "title": "fix(performance) - eager load users in Assignment notification callbacks (#7181) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8492",
           "points": 2
         },
         {
-          "type": "Issue opened",
-          "occured_at": "2026-12-14T05:05:22Z",
-          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1667",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-14T04:55:22Z",
-          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-13T11:34:35Z",
-          "title": "🐞 Bug - Subcircuit properties panel missing in Edit Layout and broken after Cancel (v0 and v1)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1665",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-13T10:47:34Z",
-          "title": "Feature - Add hover effect to quick toolbar buttons",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1664",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-14T05:05:23Z",
-          "title": "Labeled issue #1667 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1667",
+          "type": "PR opened",
+          "occured_at": "2026-12-14T17:27:42Z",
+          "title": "fix(jobs) - isolate per-project submission errors in AssignmentDeadlineSubmissionJob (#7185) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8491",
           "points": 2
         },
         {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-14T04:55:23Z",
-          "title": "Labeled issue #8485 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
+          "type": "PR opened",
+          "occured_at": "2026-12-13T15:27:46Z",
+          "title": "fix(security) - prevent CSV formula injection in Grade.to_csv (#8011) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8484",
           "points": 2
         },
         {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-14T04:55:24Z",
-          "title": "Labeled issue #8485 - pending triage",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
+          "type": "PR opened",
+          "occured_at": "2026-12-13T15:27:42Z",
+          "title": "fix(security) - enforce grades_finalized in GradePolicy#mentor? (#7182) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8483",
           "points": 2
         },
         {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-13T10:47:35Z",
-          "title": "Labeled issue #1664 - 🌟 feature",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1664",
+          "type": "PR opened",
+          "occured_at": "2026-12-13T15:27:40Z",
+          "title": "fix(api) - remove duplicate update! call in AssignmentsController#update (#7179) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8482",
           "points": 2
         },
         {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-13T11:34:36Z",
-          "title": "Labeled issue #1665 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1665",
+          "type": "PR opened",
+          "occured_at": "2026-12-09T17:45:33Z",
+          "title": "fix(docker) - copy fonts once and watch JS and CSS builds separately (#8198) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8456",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-09T17:45:30Z",
+          "title": "fix(organizations) - clear external links when all link rows are removed (#8195) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8455",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-09T17:45:26Z",
+          "title": "fix(rack-attack) - handle non-JSON bodies in json_params (#8451) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8454",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-16T19:31:06Z",
+          "title": "fix(simulator) - move projectSavedSet to after confirmed save and fix jQuery error callback (#8187)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8190",
           "points": 2
         }
       ]
@@ -4123,19 +4142,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/109491718?v=4",
       "role": "Contributor",
-      "total_points": 18,
+      "total_points": 12,
       "activity_breakdown": {
         "PR opened": {
-          "count": 3,
-          "points": 6
-        },
-        "Issue opened": {
-          "count": 4,
+          "count": 2,
           "points": 4
         },
+        "Issue opened": {
+          "count": 2,
+          "points": 2
+        },
         "Issue labeled": {
-          "count": 4,
-          "points": 8
+          "count": 3,
+          "points": 6
         }
       },
       "daily_activity": [
@@ -4143,16 +4162,6 @@
           "date": "2026-11-17",
           "count": 7,
           "points": 12
-        },
-        {
-          "date": "2026-11-16",
-          "count": 3,
-          "points": 5
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1,
-          "points": 1
         }
       ],
       "activities": [
@@ -4204,34 +4213,6 @@
           "title": "Labeled issue #1546 - 🐞 bug",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1546",
           "points": 2
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-16T06:48:09Z",
-          "title": "fix(simulator) - mark project saved only after confirmed AJAX response",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8188",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-16T06:16:45Z",
-          "title": "🐞 Bug - failed save silently marks project as saved, suppressing unsaved changes warning on navigation",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8187",
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-16T06:16:46Z",
-          "title": "Labeled issue #8187 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8187",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-15T20:29:14Z",
-          "title": "Security - Upgrade Rails 8.1.3.1 → 8.1.4.1 (High severity advisories)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8186",
-          "points": 1
         }
       ]
     },
@@ -5104,6 +5085,47 @@
       ]
     },
     {
+      "username": "SAMEERARIF43",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
+      "role": "Contributor",
+      "total_points": 4,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T18:47:39Z",
+          "title": "fix - handle missing notification resources (#8501)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8503",
+          "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T12:03:40Z",
+          "title": "docs - document raw HTML shortcode",
+          "link": "https://github.com/CircuitVerse/Blog/pull/281",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "AryamanKumarBhaskar",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/325191865?v=4",
@@ -5601,6 +5623,35 @@
       ]
     },
     {
+      "username": "YashKumar-404",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/192852439?v=4",
+      "role": "Contributor",
+      "total_points": 2,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T20:27:40Z",
+          "title": "fix - restore bitwise operations on three-valued vectors",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8506",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "sayalilachake11-blip",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/296842199?v=4",
@@ -5683,35 +5734,6 @@
           "occured_at": "2026-12-14T23:07:39Z",
           "title": "Update README.md",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8496",
-          "points": 2
-        }
-      ]
-    },
-    {
-      "username": "SAMEERARIF43",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
-      "role": "Contributor",
-      "total_points": 2,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-14",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T12:03:40Z",
-          "title": "docs - document raw HTML shortcode",
-          "link": "https://github.com/CircuitVerse/Blog/pull/281",
           "points": 2
         }
       ]

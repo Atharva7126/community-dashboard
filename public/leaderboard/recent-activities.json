@@ -1,6 +1,83 @@
 {
-  "updatedAt": 1797416814162,
+  "updatedAt": 1797478964493,
   "groups": [
+    [
+      "2026-12-16",
+      [
+        {
+          "username": "naman79820",
+          "name": null,
+          "title": "Review on PR #8458",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8458",
+          "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
+          "points": 4
+        },
+        {
+          "username": "naman79820",
+          "name": null,
+          "title": "Review on PR #1682",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1682",
+          "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
+          "points": 4
+        },
+        {
+          "username": "d4-dhiraj",
+          "name": null,
+          "title": "fix(properties-panel) - prevent numeric inputs from breaking while typing (#1684)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1685",
+          "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+          "points": 2
+        },
+        {
+          "username": "abhinab-choudhury",
+          "name": null,
+          "title": "fix - stop leaking admin emails in user serializer (#8510)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8511",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132006996?v=4",
+          "points": 2
+        },
+        {
+          "username": "abhinab-choudhury",
+          "name": null,
+          "title": "fix - add fallback UI for missing or invalid project images (#570)",
+          "link": "https://github.com/CircuitVerse/mobile-app/pull/687",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132006996?v=4",
+          "points": 2
+        },
+        {
+          "username": "abhinab-choudhury",
+          "name": null,
+          "title": "🐞 Bug - Admin users' email and personal details leak to any authenticated user via UserSerializer",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8510",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132006996?v=4",
+          "points": 1
+        },
+        {
+          "username": "abhinab-choudhury",
+          "name": null,
+          "title": "Labeled issue #8510 - 🐞 bug",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8510",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132006996?v=4",
+          "points": 2
+        },
+        {
+          "username": "abhinab-choudhury",
+          "name": null,
+          "title": "Labeled issue #8510 - pending triage",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8510",
+          "avatar_url": "https://avatars.githubusercontent.com/u/132006996?v=4",
+          "points": 2
+        },
+        {
+          "username": "manojsaipradyumnabommakanti8-blip",
+          "name": null,
+          "title": "fix - remove duplicate generateVerilog in ConstantVal (#1683)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1686",
+          "avatar_url": "https://avatars.githubusercontent.com/u/289745352?v=4",
+          "points": 2
+        }
+      ]
+    ],
     [
       "2026-12-11",
       [
@@ -1404,115 +1481,6 @@
           "title": "Labeled issue #1630 - 🌟 feature",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1630",
           "avatar_url": "https://avatars.githubusercontent.com/u/219014666?v=4",
-          "points": 2
-        }
-      ]
-    ],
-    [
-      "2026-12-03",
-      [
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "🐞 Bug - BitWidth +/- in v1 crashes with \"Maximum call stack size exceeded\"",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 1
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Labeled issue #1622 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "aryan7071",
-          "name": null,
-          "title": "Labeled issue #1622 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
-          "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
-          "points": 2
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "fix - remove redundant Rack - - Attack middleware registrations",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8429",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "🐞 Bug - Rack - - Attack middleware is registered 3 times in config/application.rb",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 1
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "Labeled issue #8428 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "yashveer-1",
-          "name": null,
-          "title": "Labeled issue #8428 - pending triage",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8428",
-          "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
-          "points": 2
-        },
-        {
-          "username": "Goblin-24",
-          "name": null,
-          "title": "🐞 Bug - Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
-          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-          "points": 1
-        },
-        {
-          "username": "Goblin-24",
-          "name": null,
-          "title": "Labeled issue #1623 - 🐞 bug",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
-          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-          "points": 2
-        },
-        {
-          "username": "Goblin-24",
-          "name": null,
-          "title": "Labeled issue #1623 - pending triage",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
-          "avatar_url": "https://avatars.githubusercontent.com/u/198809286?v=4",
-          "points": 2
-        },
-        {
-          "username": "anxkhn",
-          "name": null,
-          "title": "security(auth) - expose public JWKS endpoint at /api/v1/jwks.json for key rotation",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8437",
-          "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
-          "points": 2
-        },
-        {
-          "username": "anxkhn",
-          "name": null,
-          "title": "security(auth) - support RFC 7638 kid JWKS key rotation and algorithm-agnostic JWT keys",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8436",
-          "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
-          "points": 2
-        },
-        {
-          "username": "anxkhn",
-          "name": null,
-          "title": "security(ssl) - enforce force_ssl with safe initial HSTS and /up exclusion",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8435",
-          "avatar_url": "https://avatars.githubusercontent.com/u/83116240?v=4",
           "points": 2
         }
       ]
